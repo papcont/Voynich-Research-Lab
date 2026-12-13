@@ -60,7 +60,8 @@ def load_pages(name, choco=True):
     for p in sorted(base.rglob("*.xml")):
         if (".chocomufin." in p.name) != choco:
             continue
-        pid = p.name.replace(".chocomufin.xml", "").replace(".xml", "")
+        rel = p.relative_to(base).as_posix()  # amendment 001: unique page id
+        pid = rel[: -len(".chocomufin.xml")] if choco else rel[: -len(".xml")]
         lines, raw = page_lines(p)
         if lines:
             assert pid not in pages, pid

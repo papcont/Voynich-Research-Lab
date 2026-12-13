@@ -139,7 +139,7 @@ def main():
                 continue
             lines = read_page(p)
             if lines:
-                pages[p.name[: -len(".chocomufin.xml")]] = lines
+                pages[p.relative_to(base).as_posix()[: -len(".chocomufin.xml")]] = lines
         R = r["corpora"][c]
         S = r["sources"][c]
         check(S["pages_total"] == len(pages), f"{c} pages_total {S['pages_total']} vs {len(pages)}")
