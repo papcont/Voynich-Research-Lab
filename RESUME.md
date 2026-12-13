@@ -37,7 +37,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Recommended alternative: **E008e**, G5 artefact repair, retested on the VMS and all 14 control cells.
+`E008e_g5_artefact_repair` — **PLAN_FROZEN** (2026-12-14). R1 shrinks the boundary tables (λ by TRAIN leave-one-folio-out), R2 applies the closure only to new words. Entrants: G0, G5, G5B, G5C, and the decision entrant G5R. Cells: the VMS (E011 setting) and 14 controls. Tests H018. Next: implement, commit before the reveal, run. After that: `E010_external_claim_stress_tests`.
 
 ## Previously completed
 

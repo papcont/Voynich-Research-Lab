@@ -147,5 +147,6 @@ plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 - Natural Vietnamese (one glyph per diacritic) has low density (4–6 %).
 - The most common G5 failure on meaningful text is I1, an overshoot of edge
   MI. This may be partly a TRAIN-noise artefact.
-- Recommended next step is E008e: repair the G5 artefacts and retest
-  specificity on the VMS and all 14 control cells.
+- Active: **E008e** (PLAN_FROZEN 2026-12-14) repairs the two G5 artefacts:
+  R1 shrinks the boundary tables, R2 applies the closure only to new words.
+  It retests the VMS and all 14 control cells (H018).

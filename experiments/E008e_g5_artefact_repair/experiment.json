@@ -1,0 +1,66 @@
+{
+  "experiment_id": "E008e",
+  "name": "g5_artefact_repair",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-14",
+  "evidence_class": "FROZEN_CONTROL (repairs fixed before any repaired generator was fitted; repairs motivated by E008b-d failure patterns, declared)",
+  "question": "With boundary-table shrinkage (R1) and closure-on-new-words-only (R2), does the calibrated local generator still pass the VMS and fail all 14 meaningful-text controls?",
+  "hypotheses": [
+    "H018"
+  ],
+  "cells": {
+    "VMS": "E011 setting, 13 pairs, alpha 0.05/13",
+    "controls": "14 cells (PLAIN, C1, C2, C3, D1, D2 x PLINY/ITTB; D3 x VI1/VI2), 12 pairs each, alpha 0.05/12"
+  },
+  "entrants": [
+    "G0_bag",
+    "G5",
+    "G5B (R1)",
+    "G5C (R2)",
+    "G5R (R1+R2, decision)"
+  ],
+  "lambda_grid": [
+    0,
+    0.5,
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200,
+    500
+  ],
+  "holdout": null,
+  "seeds": {
+    "generation": [
+      20261300,
+      20261301,
+      20261302,
+      20261303,
+      20261304
+    ],
+    "bootstrap": 20261305,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ],
+    "stream_seeds": "as E008c/E008d"
+  },
+  "seed": 20261300,
+  "reused_code": {
+    "E008_run": "c1529a4",
+    "E011_run": "15c935f",
+    "E008b_run": "d06c80e",
+    "E008c_run": "1b75b38",
+    "E008d_run": "a766e83"
+  },
+  "claim_ceiling": "Whether scorecard specificity survives removal of two G5 implementation artefacts; no claim about what the VMS is."
+}

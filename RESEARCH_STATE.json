@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-14T02:00:00Z",
-  "status": "READY_TO_FREEZE_PLAN",
-  "active_experiment": "E010_external_claim_stress_tests",
-  "next_action": "Roadmap frontier: draft and freeze E010 PLAN.md (external full-decode claim stress tests; pinned claims from external/repos.yml; claim-agnostic blind controls fixed before any run; NOT_EXECUTABLE if no executable pinned mapping). Recommended alternative (human choice): E008e G5 artefact repair (closure on new words only; shrunk boundary tables), preregistered on VMS plus all 14 meaning-text control cells, to test whether scorecard specificity survives.",
+  "updated_utc": "2026-12-14T02:30:00Z",
+  "status": "PLAN_FROZEN",
+  "active_experiment": "E008e_g5_artefact_repair",
+  "next_action": "Implement E008e run.py (provenance-tracking G3, R1 shrinkage with TRAIN LOFO lambda, R2 masked closure, G5/G5B/G5C/G5R, parameterised compare; selftest that lambda=0 + R2 off reproduces E011 G5 exactly) and an independent validate.py; commit pre-reveal; run VMS + 14 controls; results.json then REPORT.md. Afterwards E010 (READY_TO_FREEZE_PLAN).",
   "blocked_reason": null,
   "last_completed_experiment": "E008d_dense_neighbourhood_controls",
   "last_completed_result": "ALL_SPECIFIC (H017 FALSIFIED; abjad reaches VMS-level density, rejection thin)",
