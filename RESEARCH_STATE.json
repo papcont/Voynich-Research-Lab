@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-14T05:00:00Z",
-  "status": "PLAN_FROZEN",
-  "active_experiment": "E012_line_preserving_natural_controls",
-  "next_action": "Implement E012 run.py (ALTO pages, hash page sample to >=25,564 tokens, E012 split, E011 entrants + G0, real I3/I4 CIs) and an independent validate.py; commit pre-reveal; run; results.json then REPORT.md.",
+  "updated_utc": "2026-12-13T22:00:00Z",
+  "status": "READY_TO_FREEZE_PLAN",
+  "active_experiment": "E013_line_end_effect_robustness",
+  "next_action": "Draft and freeze E013 PLAN.md: inventory-robust comparison of the line-end glyph shift between the VMS (E011 A/B EVAL) and the E012 manuscript corpora. Candidate frozen measures: I4 normalised by last-glyph entropy, a within-line control contrast (last vs penultimate token position), and a page-label permutation null for each corpus. Label honestly: E012 values are already seen, so this is a robustness check of the E012 FALSIFIED reading, not a fresh holdout. Optional extension (human decision): a non-Latin-script line-preserving corpus (e.g. HTR-United Hebrew/Arabic sets) subject to licence verification.",
   "blocked_reason": null,
-  "last_completed_experiment": "E010_external_claim_stress_tests",
-  "last_completed_result": "NOT_EXECUTABLE (no pinned, licensed, executable decode mapping; one repo excluded as suspected lure)",
+  "last_completed_experiment": "E012_line_preserving_natural_controls",
+  "last_completed_result": "H019 FALSIFIED (manuscript line-end shift ~4-5x smaller than VMS), H020 MIXED, H021 MIXED, H022 SUPPORTED",
   "scientific_claim_ceiling": "Structural evidence only; no plaintext, language or semantic decipherment claim.",
   "auto_advance": true
 }

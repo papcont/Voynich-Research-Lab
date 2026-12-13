@@ -30,22 +30,22 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E010_external_claim_stress_tests` — **NOT_EXECUTABLE** (2026-12-14). Audit: `audit.py` → `results.json`, validator PASS.
+`E012_line_preserving_natural_controls` — **COMPLETE** (2026-12-13). `run.py` → `results.json`, validator PASS.
 
-- No pinned semantic claim has an executable, pinned and licensed mapping.
-- One repository is excluded as a suspected lure (do not download from it).
-- The stress protocol S1–S4 is frozen for future claims.
+- Medieval Latin and Old French manuscripts with real line breaks show a line-end glyph shift about 4–5× smaller than the VMS (H019 FALSIFIED).
+- Line-start shift: VMS scale in Old French only (H020 MIXED). G1_2 fails I4 in Latin only (H021 MIXED). G5 still rejected in both (H022 SUPPORTED).
+- Date note: labels "2026-12-14" on E008e/E010/E012-freeze are erroneous; git timestamps (2026-12-13 UTC) are authoritative.
 
 ## Active frontier
 
-`E012_line_preserving_natural_controls` — **PLAN_FROZEN** (2026-12-14).
+`E013_line_end_effect_robustness` — **READY_TO_FREEZE_PLAN**.
 
-- Data: CREMMA Latin and Old French manuscript ground truth with real line breaks. Fetch with `python scripts/fetch_htr_controls.py` (gitignored `data/raw/htr/`).
-- Tests: H019 (line-end I4 at VMS scale), H020 (line-start I3), H021 (G1_2 fails I4), H022 (G5 still rejected).
-- Next: implement, commit before the reveal, run.
+- Goal: check whether the E012 contrast survives inventory-size normalisation and a within-line position control. E012 values are already seen: robustness check, not a holdout.
+- Data: `python scripts/fetch_htr_controls.py` (gitignored `data/raw/htr/`).
 
 ## Previously completed
 
+- `E012_line_preserving_natural_controls` — H019 FALSIFIED (VMS line-end shift 4–5× larger than in two manuscript corpora), H020/H021 MIXED, H022 SUPPORTED.
 - `E010_external_claim_stress_tests` — NOT_EXECUTABLE (no executable pinned decode; one lure repo excluded).
 - `E008e_g5_artefact_repair` — VMS_FIT_LOST (repaired generator fails the VMS too; G5 contrast implementation-fragile; H018 falsified).
 - `E008d_dense_neighbourhood_controls` — ALL_SPECIFIC (abjad reaches VMS-level density; rejection thin; H017 falsified).

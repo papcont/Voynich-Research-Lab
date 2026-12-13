@@ -1,8 +1,8 @@
 {
   "experiment_id": "E012",
   "name": "line_preserving_natural_controls",
-  "status": "PLAN_FROZEN",
-  "frozen_utc": "2026-12-14",
+  "status": "COMPLETE",
+  "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_CONTROL (no item value computed on either manuscript corpus before freeze)",
   "question": "Do medieval manuscripts with real line breaks show VMS-scale line-end/line-start glyph shifts, and do they defeat a line-agnostic generator as the VMS does?",
   "hypotheses": [
@@ -69,5 +69,19 @@
     "E008_run": "c1529a4",
     "E011_run": "15c935f"
   },
-  "claim_ceiling": "Whether natural manuscripts with real lines show VMS-scale line effects and defeat a line-agnostic generator; no claim about what the VMS is."
+  "claim_ceiling": "Whether natural manuscripts with real lines show VMS-scale line effects and defeat a line-agnostic generator; no claim about what the VMS is.",
+  "result": {
+    "H019": "FALSIFIED",
+    "H020": "MIXED",
+    "H021": "MIXED",
+    "H022": "SUPPORTED"
+  },
+  "amendments": [
+    "PREFLIGHT_AMENDMENT_001.md (unique page ids; before any target value)"
+  ],
+  "commits": {
+    "plan": "2c9f0ff",
+    "code": "513b99f",
+    "amendment_001": "a997813"
+  }
 }

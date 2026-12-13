@@ -136,23 +136,7 @@ homophony, verbose two-glyph coding and contraction with a mark.
 - Family C is not excluded: only three schemes with one parameterisation each
   were tested.
 
-E010 is **NOT_EXECUTABLE** (2026-12-14).
-
-- None of the three pinned semantic-claim repositories has a fixed, pinned
-  and licensed mapping.
-- `manuscript-phoneme-decipher` is excluded as a suspected lure: an
-  automated commit-padding workflow, a promised engine that is absent, and
-  download buttons.
-- `voynichmanuscriptdecoded` keeps its key in Google Sheets only and has no
-  licence.
-- The stress protocol S1–S4 is frozen for any future claim.
-
-The human chose option (d). Active: **E012** (PLAN_FROZEN 2026-12-14), a
-line-preserving natural-language control. It uses medieval Latin and Old
-French manuscript ground truth with real line breaks (HTR-United CREMMA, CC BY
-4.0) to test whether VMS-scale line-end and line-start shifts and the
-failure of a line-agnostic generator also occur in natural manuscripts
-(H019–H022). E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
+E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
 plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 
 - An abjad of ITTB Latin reaches **VMS-level near-repeat density** (22–24 %),
@@ -162,6 +146,7 @@ plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 - Natural Vietnamese (one glyph per diacritic) has low density (4–6 %).
 - The most common G5 failure on meaningful text is I1, an overshoot of edge
   MI. This may be partly a TRAIN-noise artefact.
+
 E008e is **complete: VMS_FIT_LOST, H018 FALSIFIED** (2026-12-14; plan
 `4d35802`, code `ead352e`, validator PASS). It repaired the two G5 artefacts:
 R1 shrinks the boundary tables, R2 applies the closure only to new words.
@@ -188,9 +173,24 @@ E010 is **NOT_EXECUTABLE** (2026-12-14).
   licence.
 - The stress protocol S1–S4 is frozen for any future claim.
 
-The human chose option (d). Active: **E012** (PLAN_FROZEN 2026-12-14), a
-line-preserving natural-language control. It uses medieval Latin and Old
-French manuscript ground truth with real line breaks (HTR-United CREMMA, CC BY
-4.0) to test whether VMS-scale line-end and line-start shifts and the
-failure of a line-agnostic generator also occur in natural manuscripts
-(H019–H022).
+The human chose option (d): line-preserving natural-language controls.
+
+E012 is **complete** (2026-12-13; plan `2c9f0ff`, code `513b99f`, amendment
+001 `a997813` before any target value, validator PASS). It used CREMMA
+medieval Latin and Old French manuscript ground truth with real line breaks.
+
+- **H019 FALSIFIED** (prediction wrong): the line-end shift I4 is non-zero
+  but about **4–5× smaller** than in the VMS (0.0077 in both corpora, against
+  0.032 / 0.038). Both VMS values lie above both upper CI bounds.
+- The VMS line-end effect is therefore unusual relative to these
+  manuscripts. That is not evidence of meaninglessness: script, scribe and
+  inventory differ.
+- **H020 MIXED**: the line-start shift reaches VMS scale in Old French
+  (0.042), possibly through capitals, but not in Latin (0.018).
+- **H021 MIXED**: G1_2 fails I4 in Latin only. In Old French,
+  between-manuscript heterogeneity (TRAIN I4 0.025) absorbs it.
+- **H022 SUPPORTED**: G5 is rejected in both corpora (I1, I7; plus I5 or an
+  I4 overshoot).
+
+Date correction: the labels "2026-12-14" for E008e, E010 and the E012 freeze
+are erroneous. The git commit timestamps (2026-12-13 UTC) are authoritative.

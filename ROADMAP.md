@@ -17,7 +17,8 @@
 | E008d | DONE — ALL_SPECIFIC (H017 falsified) | Dense-neighbourhood controls: abjad of ITTB reaches VMS-level near-repeat density but G5 still (thinly) rejected; Vietnamese density low; I1 overshoot is the most common G5 failure |
 | E008e | DONE — VMS_FIT_LOST (H018 falsified) | G5 artefact repair: repaired G5R still rejected on all 14 controls but also on the VMS; the G5 VMS-vs-control contrast is implementation-fragile |
 | E008f | OPTIONAL (human decision) | Preregistered robustness family of generator implementations (boundary estimator × closure scope); G-family claims must hold across all members |
-| **E012** | **PLAN_FROZEN** | Line-preserving natural controls: medieval Latin and Old French manuscripts (HTR-United CREMMA, real line breaks) — VMS-scale line effects? line-agnostic generator defeated? |
+| E012 | COMPLETE | Line-preserving natural controls (CREMMA Latin/Old French): line-end shift 4–5× below VMS (H019 FALSIFIED), H020/H021 MIXED, G5 still rejected (H022 SUPPORTED) |
+| **E013** | **READY_TO_FREEZE_PLAN** | Robustness of the VMS-vs-manuscript line-end contrast: inventory-normalised I4, within-line position control, permutation null |
 | E011 | DONE — DISCRIMINATING | Calibrated self-citation (copy rates matched on development net of chance matches) + explicit line-end mechanism, fresh preregistration and split |
 
 ## Unscheduled ideas (not preregistered, no claims)
