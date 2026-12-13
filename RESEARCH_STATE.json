@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T21:30:00Z",
-  "status": "READY_TO_FREEZE_PLAN",
-  "active_experiment": "E009_deshuffling_blind_test",
-  "next_action": "Draft and freeze E009 PLAN.md (H010 Deshuffling Matrix): pin and license-check the upstream spec (external/repos.yml, CC-BY-4.0 stated), decide whether the published rules are deterministic enough to reimplement blind (else record SPECIFICATION_AMBIGUITY or BLOCKED), define blind controls (shuffled/Markov/generator inputs through the same pipeline), a Latin-ness metric fixed before any run, a fresh folio split, and the claim ceiling (readable Latin is not validation). Compute nothing before the freeze.",
+  "updated_utc": "2026-12-13T22:00:00Z",
+  "status": "PLAN_FROZEN",
+  "active_experiment": "E011_calibrated_selfcitation_line_end",
+  "next_action": "Implement frozen E011 PLAN.md: run.py importing E008 run.py (commit c1529a4) for items/G1_2/G3S, adding the line-end closure (G1_2E) and calibrated self-citation G5 (8-iteration calibration on TRAIN only), role-swapped arms (TRAIN = E008 folds {3,4}, EVAL = {0,1,2}), 13 fixed pairs, alpha 0.05/13; independent validate.py. Commit code before running; results.json before REPORT.md.",
   "blocked_reason": null,
-  "last_completed_experiment": "E008_mechanism_competition",
-  "last_completed_result": "ALL_REJECTED",
+  "last_completed_experiment": "E009_deshuffling_blind_test",
+  "last_completed_result": "NOT_EXECUTABLE_UPSTREAM_UNAVAILABLE",
   "scientific_claim_ceiling": "Structural evidence only; no plaintext, language or semantic decipherment claim.",
   "auto_advance": true
 }

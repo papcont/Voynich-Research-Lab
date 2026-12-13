@@ -41,10 +41,11 @@ Retained structural observations:
 
 ## Active frontier
 
-`E009_deshuffling_blind_test` — **READY_TO_FREEZE_PLAN** (stub draft). The next cycle drafts and freezes an independent blind implementation test of the Deshuffling Matrix (H010) from its published specification, pinned in `external/repos.yml`. Readable Latin output is not validation, and blind controls are required. High-value alternative: E011 (see ROADMAP).
+`E011_calibrated_selfcitation_line_end` — **PLAN_FROZEN**. Role-swapped split: E008's holdout folios are TRAIN, and E008's development folios are EVAL. The E008 scorecard is reused unchanged (13 pairs, α = 0.05/13, imported code at `c1529a4`). Entrants: G1_2 and G3S as references, plus G1_2E (order-2 chain + line-end closure) and G5 (calibrated self-citation + closure). Hypotheses H013 and H014. E009 is NOT_EXECUTABLE because its upstream is unavailable.
 
 ## Previously completed
 
+- `E009_deshuffling_blind_test` — NOT_EXECUTABLE (pinned upstream no longer reachable; H010 untested).
 - `E008_mechanism_competition` — ALL_REJECTED (line-end effect unexplained by all eight generators; edge effect reproduced by order-2 char context).
 - `E007_p70_replication` — REPRODUCED_BUT_NOT_VALIDATED (P70 best overall, not in section P; H009 not supported as uniquely explanatory).
 - `E006_canonical_sequence_holdout` — INCONCLUSIVE_UNDERPOWERED (1 qualifying holdout chain < floor 3; H008 unresolved; no tuning of the revealed holdout).

@@ -1,0 +1,49 @@
+{
+  "experiment_id": "E011",
+  "name": "calibrated_selfcitation_line_end",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-13",
+  "evidence_class": "FROZEN_HOLDOUT (role-swapped: E008 holdout -> TRAIN, E008 development -> EVAL)",
+  "hypotheses": [
+    "H013",
+    "H014"
+  ],
+  "inputs": [
+    {
+      "source": "data/raw/ZL3b-n.txt",
+      "identity": "upstream_git_blob_sha1:2a4533ab9bdfa85db9bad602d590978953055df1"
+    }
+  ],
+  "reused_code": {
+    "path": "experiments/E008_mechanism_competition/run.py",
+    "commit": "c1529a4"
+  },
+  "scorecard": "E008 items I1-I7; 13 informative pairs fixed by E008 Stage 1; alpha=0.05/13; E008 FAIL rule",
+  "entrants": [
+    "G1_2",
+    "G3S_selfcitation_place_rules",
+    "G1_2E",
+    "G5_calibrated_selfcitation_closure"
+  ],
+  "seeds": {
+    "generation": [
+      20261220,
+      20261221,
+      20261222,
+      20261223,
+      20261224
+    ],
+    "bootstrap": 20261225,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ]
+  },
+  "claim_ceiling": "Mechanism-level: a local line-end closure can/cannot generate the line-final shift; calibrated self-citation does/does not reproduce the scorecard. No semantics."
+}

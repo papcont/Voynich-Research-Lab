@@ -1,0 +1,9 @@
+{
+  "experiment_id": "E009",
+  "name": "deshuffling_blind_test",
+  "status": "NOT_EXECUTABLE",
+  "result": "UPSTREAM_UNAVAILABLE",
+  "checked_utc": "2026-12-13",
+  "hypothesis": "H010",
+  "pin": "36b747b69d830ac77300b7eacecb6ec5a3f887cd"
+}

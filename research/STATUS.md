@@ -88,9 +88,14 @@ generator.
   falsified only at the implementation level.
 - H012 (Markov ≤ 3 insufficient) held.
 
-Next frontier: **E009** — Deshuffling Matrix blind test (queued; plan not yet
-drafted). Candidate follow-up **E011** (calibrated self-citation + explicit
-line-end mechanism, freshly preregistered) is listed in `ROADMAP.md`. The 2026-12-13
+E009 (Deshuffling Matrix, H010) is **not executable**: the pinned upstream
+repository is no longer publicly reachable (checked 2026-12-13) and no copy was
+vendored. H010 stays untested; reconstructing the rules from memory would
+break provenance.
+
+Next frontier: **E011** — calibrated self-citation + explicit line-end closure
+(**PLAN_FROZEN**). It uses a role-swapped split, with E008's holdout as
+training data and E008's development folios for evaluation. H013 and H014. The 2026-12-13
 scouting adds concrete G-family competitors (`voynich-scribe` copy-and-mutate
 generator) and a methodological constraint (`voynich-testbench`: null order
 decides solver detection). See `external/repos.yml`.

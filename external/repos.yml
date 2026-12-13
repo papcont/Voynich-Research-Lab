@@ -41,6 +41,7 @@ repos:
     use: [independent_implementation, blind_latin_output_test]
     caveat: Mostly specifications/PDFs; readable Latin is not validation.
     license_note: CC-BY-4.0 stated.
+    availability: UNAVAILABLE as of 2026-12-13 (not publicly reachable; no vendored copy). E009 not executable.
 
   - name: voynich-nlp-analysis
     url: https://github.com/ifexthy/voynich-nlp-analysis
