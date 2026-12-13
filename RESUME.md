@@ -30,19 +30,19 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E011_calibrated_selfcitation_line_end` — **COMPLETED, DISCRIMINATING** (2026-12-13; plan `cecc06e`, code `15c935f`, validator PASS). Role-swapped split: E008's holdout is TRAIN and its development folios are EVAL. The E008 scorecard is reused unchanged.
+`E008b_latin_specificity_control` — **COMPLETED, BOTH_SPECIFIC** (2026-12-13; plan `708b9ac`, code `d06c80e`, validator PASS). Pliny NH 20–27 and UD Latin ITTB were poured into the VMS layouts and scored with the E008/E011 scorecard (I2 excluded, α = 0.05/12).
 
-- G5 (calibrated self-citation + place/boundary rules + line-end closure) is NOT_REJECTED on 13/13 pairs, so H013 is not falsified.
-- G1_2E (order-2 chain + closure) fails I4 in B, so H014 is falsified.
-- Calibrated copy rates are small, which means most local repetition is chance.
-- This is not evidence of meaninglessness.
+- G5 is REJECTED on both Latin corpora (mainly I7 near-repeats), so H015 is SUPPORTED. The prediction was wrong.
+- Latin near-repeats are 3–5 % (about chance). The VMS has 20–25 %, which G5 matches.
+- Raw Latin texts: `python scripts/fetch_latin_controls.py` (gitignored `data/raw/`).
 
 ## Active frontier
 
-`E008b_latin_specificity_control` — **PLAN_FROZEN** (2026-12-13). Meaningful-text control: Pliny NH 20–27 and UD Latin ITTB poured into the VMS layouts and scored with the E008/E011 scorecard (I2 excluded, 12 pairs per corpus, G0 as power anchor). Fetch the corpora with `python scripts/fetch_latin_controls.py` (gitignored `data/raw/`). Next: implement run.py/validate.py, commit them before the reveal, then run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Queued: **E008c**, C-family encodings of the same Latin, testing whether they raise one-edit-neighbour density to VMS levels.
 
 ## Previously completed
 
+- `E008b_latin_specificity_control` — BOTH_SPECIFIC (scorecard rejects G5 on meaningful Latin via near-repeat density; H015 supported).
 - `E011_calibrated_selfcitation_line_end` — DISCRIMINATING (G5 passes all 13 pairs; closure-only fails line-end in B).
 - `E009_deshuffling_blind_test` — NOT_EXECUTABLE (pinned upstream no longer reachable; H010 untested).
 - `E008_mechanism_competition` — ALL_REJECTED (line-end effect unexplained by all eight generators; edge effect reproduced by order-2 char context).

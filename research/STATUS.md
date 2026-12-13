@@ -108,9 +108,20 @@ E011 is **complete: DISCRIMINATING** (2026-12-13, role-swapped split, code
 - None of this is evidence of meaninglessness: the tables are learned from
   the text, power is limited, and N/C planted controls are untested.
 
-Active: **E008b** — a specificity control (PLAN_FROZEN 2026-12-13). The human
-chose the corpora: Pliny, *Naturalis Historia* 20–27 (Perseus, CC BY-SA 4.0),
-and the UD Latin ITTB (CC BY-NC-SA 3.0). Each is poured into the VMS A/B
-layouts and scored with the same scorecard and generators (G0 as the power
-anchor). The question: does G5 also pass on meaningful Latin (H015,
-predicted falsified)? After that, **E010**, external decode-claim stress tests.
+E008b is **complete: both corpora SPECIFIC, H015 SUPPORTED** (2026-12-13;
+plan `708b9ac`, code `d06c80e`, validator PASS; the prediction was wrong).
+Pliny NH 20–27 and UD Latin ITTB were poured into the VMS A/B layouts.
+
+- The same scorecard that G5 passes on the VMS **rejects G5 on meaningful
+  Latin**, mainly on near-repeats (I7) in all four layouts.
+- Latin has about 3–5 % one-edit near-repeats, roughly chance from its real
+  vocabulary. G5's word model over-produces them, and the calibration
+  floors at zero.
+- The VMS has 20–25 %, which G5 matches.
+- So passing the scorecard is non-trivial. The separating property is the
+  density of one-edit neighbours.
+- This is not evidence of meaninglessness: one language, reflowed lines, no
+  cipher controls yet (E008c queued).
+
+Next frontier: **E010** — stress tests of external full-decode claims
+(READY_TO_FREEZE_PLAN).

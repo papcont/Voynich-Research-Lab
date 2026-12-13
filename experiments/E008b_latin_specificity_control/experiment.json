@@ -1,7 +1,7 @@
 {
   "experiment_id": "E008b",
   "name": "latin_specificity_control",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_CONTROL (meaningful-text control; Latin item values not computed before freeze)",
   "question": "Does the E008/E011 local scorecard reject the calibrated local generator G5 when the target text is meaningful Latin?",
@@ -66,5 +66,14 @@
     "E008_run": "c1529a4",
     "E011_run": "15c935f"
   },
-  "claim_ceiling": "On reflowed Latin (Pliny 20-27; ITTB) the scorecard does / does not reject the calibrated local generator. No semantic or language claim about the VMS."
+  "claim_ceiling": "On reflowed Latin (Pliny 20-27; ITTB) the scorecard does / does not reject the calibrated local generator. No semantic or language claim about the VMS.",
+  "result": "BOTH_SPECIFIC",
+  "labels": {
+    "PLINY": "SPECIFIC",
+    "ITTB": "SPECIFIC"
+  },
+  "H015": "SUPPORTED",
+  "plan_commit": "708b9ac",
+  "pre_reveal_code_commit": "d06c80e",
+  "amendments": []
 }
