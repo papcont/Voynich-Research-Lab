@@ -30,17 +30,19 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E008d_dense_neighbourhood_controls` — **COMPLETED, ALL_SPECIFIC** (2026-12-13; plan `6fd83a4`, code `a766e83`, validator PASS). Mechanisms: D1 contraction + homophony, D2 abjad (Latin), D3 natural Vietnamese (UD VTB, two disjoint samples).
+`E008e_g5_artefact_repair` — **COMPLETED, VMS_FIT_LOST** (2026-12-14; plan `4d35802`, code `ead352e`, validator PASS). H018 FALSIFIED.
 
-- H017 is FALSIFIED, as predicted.
-- ITTB abjad reaches VMS-level near-repeat density (0.225 / 0.235). G5 is rejected there only thinly (A I1 plus the I4 artefact).
+- The repaired G5R (R1 boundary shrinkage + R2 closure on new words only) is rejected on all 14 controls and on the VMS.
+- The original G5 replicates under fresh seeds.
+- The VMS-vs-control contrast is implementation-fragile.
 
 ## Active frontier
 
-`E008e_g5_artefact_repair` — **PLAN_FROZEN** (2026-12-14). R1 shrinks the boundary tables (λ by TRAIN leave-one-folio-out), R2 applies the closure only to new words. Entrants: G0, G5, G5B, G5C, and the decision entrant G5R. Cells: the VMS (E011 setting) and 14 controls. Tests H018. Next: implement, commit before the reveal, run. After that: `E010_external_claim_stress_tests`.
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Optional (human decision): **E008f**, a robustness family of generator implementations.
 
 ## Previously completed
 
+- `E008e_g5_artefact_repair` — VMS_FIT_LOST (repaired generator fails the VMS too; G5 contrast implementation-fragile; H018 falsified).
 - `E008d_dense_neighbourhood_controls` — ALL_SPECIFIC (abjad reaches VMS-level density; rejection thin; H017 falsified).
 - `E008c_c_family_encoding_control` — ALL_SPECIFIC (3 encodings of Latin still rejected; near-repeat density far below VMS; H016 falsified).
 - `E008b_latin_specificity_control` — BOTH_SPECIFIC (scorecard rejects G5 on meaningful Latin via near-repeat density; H015 supported).

@@ -147,6 +147,20 @@ plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 - Natural Vietnamese (one glyph per diacritic) has low density (4–6 %).
 - The most common G5 failure on meaningful text is I1, an overshoot of edge
   MI. This may be partly a TRAIN-noise artefact.
-- Active: **E008e** (PLAN_FROZEN 2026-12-14) repairs the two G5 artefacts:
-  R1 shrinks the boundary tables, R2 applies the closure only to new words.
-  It retests the VMS and all 14 control cells (H018).
+E008e is **complete: VMS_FIT_LOST, H018 FALSIFIED** (2026-12-14; plan
+`4d35802`, code `ead352e`, validator PASS). It repaired the two G5 artefacts:
+R1 shrinks the boundary tables, R2 applies the closure only to new words.
+
+- The repaired G5R is still rejected on all 14 meaningful-text controls.
+- But G5R is **also rejected on the VMS** (A I7, B I1, B I2).
+- The original G5 replicates under fresh seeds: it passes the VMS and fails
+  14/14 controls.
+- The shrinkage confirms the plug-in I1 overshoot on the controls, but it
+  overcorrects.
+- So the "local generator matches the VMS but not meaningful text" contrast
+  is **implementation-fragile**. Further G-family claims need
+  robustness across a preregistered family of implementations (optional
+  E008f).
+
+Next frontier: **E010** — stress tests of external full-decode claims
+(READY_TO_FREEZE_PLAN).

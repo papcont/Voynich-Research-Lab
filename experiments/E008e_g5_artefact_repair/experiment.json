@@ -1,7 +1,7 @@
 {
   "experiment_id": "E008e",
   "name": "g5_artefact_repair",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-14",
   "evidence_class": "FROZEN_CONTROL (repairs fixed before any repaired generator was fitted; repairs motivated by E008b-d failure patterns, declared)",
   "question": "With boundary-table shrinkage (R1) and closure-on-new-words-only (R2), does the calibrated local generator still pass the VMS and fail all 14 meaningful-text controls?",
@@ -62,5 +62,12 @@
     "E008c_run": "1b75b38",
     "E008d_run": "a766e83"
   },
-  "claim_ceiling": "Whether scorecard specificity survives removal of two G5 implementation artefacts; no claim about what the VMS is."
+  "claim_ceiling": "Whether scorecard specificity survives removal of two G5 implementation artefacts; no claim about what the VMS is.",
+  "result": "VMS_FIT_LOST",
+  "H018": "FALSIFIED",
+  "plan_commit": "4d35802",
+  "pre_reveal_code_commit": "ead352e",
+  "amendments": [
+    "PREFLIGHT_AMENDMENT_001.md"
+  ]
 }
