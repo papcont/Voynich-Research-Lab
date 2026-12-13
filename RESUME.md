@@ -37,7 +37,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Recommended alternative: **E008e**, G5 artefact repair, retested on the VMS and all 20 control cells.
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Recommended alternative: **E008e**, G5 artefact repair, retested on the VMS and all 14 control cells.
 
 ## Previously completed
 

@@ -148,4 +148,4 @@ plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 - The most common G5 failure on meaningful text is I1, an overshoot of edge
   MI. This may be partly a TRAIN-noise artefact.
 - Recommended next step is E008e: repair the G5 artefacts and retest
-  specificity on the VMS and all 20 control cells.
+  specificity on the VMS and all 14 control cells.

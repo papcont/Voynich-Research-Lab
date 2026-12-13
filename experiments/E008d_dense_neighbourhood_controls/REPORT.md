@@ -103,8 +103,10 @@ So in the one cell that reaches VMS-level density, the rejection rests on:
 
 - None of the three mechanisms lets the calibrated local generator pass the
   scorecard on both of its corpora.
-- The scorecard remains specific across 2 + 6 + 6 + 6 = 20 meaningful-text
-  cells (E008b, E008c, E008d).
+- The scorecard remains specific across 2 + 6 + 6 = 14 meaningful-text cells
+  (E008b, E008c, E008d).
+  *Erratum (2026-12-14): the first version said "2 + 6 + 6 + 6 = 20". That
+  was an arithmetic slip; no result is affected.*
 
 **What changes**
 
@@ -134,7 +136,7 @@ So in the one cell that reaches VMS-level density, the rejection rests on:
 ## 6. Follow-ups (not run)
 
 1. **G5 artefact repair**, preregistered and tested on the VMS together with
-   all 20 control cells:
+   all 14 control cells:
    - apply the closure only to newly generated words;
    - shrink the boundary tables.
    - This checks whether specificity survives once the known artefacts are

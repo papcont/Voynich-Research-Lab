@@ -15,7 +15,7 @@
 | E008b | DONE — BOTH_SPECIFIC (H015 supported) | Specificity control: scorecard on meaningful Latin (Pliny NH 20–27, ITTB) poured into the VMS layouts; G5 rejected on Latin via near-repeat density |
 | E008c | DONE — ALL_SPECIFIC (H016 falsified) | C-family controls: vowel-homophonic / verbose 2-glyph / contraction encodings of the same Latin; near-repeat density rises at most to 0.107 vs VMS 0.20–0.25; G5 still rejected |
 | E008d | DONE — ALL_SPECIFIC (H017 falsified) | Dense-neighbourhood controls: abjad of ITTB reaches VMS-level near-repeat density but G5 still (thinly) rejected; Vietnamese density low; I1 overshoot is the most common G5 failure |
-| E008e | QUEUED | G5 artefact repair (closure on new words only; shrunk boundary tables), preregistered on VMS + all 20 meaningful-text control cells: does specificity survive? |
+| E008e | QUEUED | G5 artefact repair (closure on new words only; shrunk boundary tables), preregistered on VMS + all 14 meaningful-text control cells: does specificity survive? |
 | E011 | DONE — DISCRIMINATING | Calibrated self-citation (copy rates matched on development net of chance matches) + explicit line-end mechanism, fresh preregistration and split |
 
 ## Unscheduled ideas (not preregistered, no claims)
