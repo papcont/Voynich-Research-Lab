@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T22:40:00Z",
-  "status": "READY_TO_FREEZE_PLAN",
-  "active_experiment": "E010_external_claim_stress_tests",
-  "next_action": "Draft and freeze E010 PLAN.md: pick pinned external full-decode claims from external/repos.yml (semantic_claim category), check licence and availability at pin, and define claim-agnostic stress tests fixed before any run: blind controls (G5/E011 output, shuffled text, other folios through the same mapping), output degrees of freedom, and predictions on unseen folios. Treat glosses as competitors, never gold. If no claim has an executable, pinned mapping, record NOT_EXECUTABLE rather than reconstructing it.",
+  "updated_utc": "2026-12-13T23:30:00Z",
+  "status": "PLAN_FROZEN",
+  "active_experiment": "E008b_latin_specificity_control",
+  "next_action": "Implement E008b run.py (import E008 run.py c1529a4 and E011 run.py 15c935f unchanged; add G0 to E011 compare) and an independent validate.py; commit pre-reveal; then run, write results.json, then REPORT.md. After E008b, return to E010 (READY_TO_FREEZE_PLAN).",
   "blocked_reason": null,
   "last_completed_experiment": "E011_calibrated_selfcitation_line_end",
   "last_completed_result": "DISCRIMINATING",

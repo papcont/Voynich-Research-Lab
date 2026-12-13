@@ -108,8 +108,9 @@ E011 is **complete: DISCRIMINATING** (2026-12-13, role-swapped split, code
 - None of this is evidence of meaninglessness: the tables are learned from
   the text, power is limited, and N/C planted controls are untested.
 
-Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN; not drafted). **E008b**, the N/C planted controls on
-the E008 scorecard and the decisive complement to E011, needs a natural-
-language corpus with verified license and provenance. Choosing that corpus is
-a human decision.
+Active: **E008b** — a specificity control (PLAN_FROZEN 2026-12-13). The human
+chose the corpora: Pliny, *Naturalis Historia* 20–27 (Perseus, CC BY-SA 4.0),
+and the UD Latin ITTB (CC BY-NC-SA 3.0). Each is poured into the VMS A/B
+layouts and scored with the same scorecard and generators (G0 as the power
+anchor). The question: does G5 also pass on meaningful Latin (H015,
+predicted falsified)? After that, **E010**, external decode-claim stress tests.

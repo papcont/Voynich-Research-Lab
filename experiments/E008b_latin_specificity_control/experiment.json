@@ -1,0 +1,70 @@
+{
+  "experiment_id": "E008b",
+  "name": "latin_specificity_control",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-13",
+  "evidence_class": "FROZEN_CONTROL (meaningful-text control; Latin item values not computed before freeze)",
+  "question": "Does the E008/E011 local scorecard reject the calibrated local generator G5 when the target text is meaningful Latin?",
+  "hypotheses": [
+    "H015"
+  ],
+  "inputs": [
+    {
+      "source": "data/raw/phi0978.phi001.perseus-lat2.xml",
+      "identity": "upstream_git_blob_sha1:01c917eafaec4a75da3704c86c97274dee82bdbc",
+      "books": "20-27"
+    },
+    {
+      "source": "data/raw/la_ittb-ud-train.conllu",
+      "identity": "upstream_git_blob_sha1:710eb569fcc14184ad8340dfb0a92759b666275d"
+    },
+    {
+      "source": "data/raw/ZL3b-n.txt",
+      "identity": "upstream_git_blob_sha1:2a4533ab9bdfa85db9bad602d590978953055df1",
+      "use": "layout only"
+    }
+  ],
+  "holdout": null,
+  "metrics": [
+    "I1_EDGE_MI",
+    "I3_LINE_START_JSD",
+    "I4_LINE_END_JSD",
+    "I5_LEN_MEAN",
+    "I6_EXACT_REPEAT",
+    "I7_NEAR_REPEAT"
+  ],
+  "nulls": [
+    "G0_bag (power anchor)",
+    "G1_2",
+    "G3S_selfcitation_place_rules",
+    "G1_2E",
+    "G5_calibrated_selfcitation_closure"
+  ],
+  "alpha": "0.05/12 per corpus",
+  "seeds": {
+    "generation": [
+      20261240,
+      20261241,
+      20261242,
+      20261243,
+      20261244
+    ],
+    "bootstrap": 20261245,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ]
+  },
+  "seed": 20261240,
+  "reused_code": {
+    "E008_run": "c1529a4",
+    "E011_run": "15c935f"
+  },
+  "claim_ceiling": "On reflowed Latin (Pliny 20-27; ITTB) the scorecard does / does not reject the calibrated local generator. No semantic or language claim about the VMS."
+}

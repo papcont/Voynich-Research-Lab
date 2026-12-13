@@ -39,7 +39,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Pending human decision: **E008b**, N/C planted controls, needs a natural-language corpus with verified license.
+`E008b_latin_specificity_control` — **PLAN_FROZEN** (2026-12-13). Meaningful-text control: Pliny NH 20–27 and UD Latin ITTB poured into the VMS layouts and scored with the E008/E011 scorecard (I2 excluded, 12 pairs per corpus, G0 as power anchor). Fetch the corpora with `python scripts/fetch_latin_controls.py` (gitignored `data/raw/`). Next: implement run.py/validate.py, commit them before the reveal, then run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
 
 ## Previously completed
 

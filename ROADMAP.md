@@ -11,8 +11,8 @@
 | E007 | DONE — REPRODUCED_BUT_NOT_VALIDATED | Independent P70 grammar replication |
 | E008 | DONE — ALL_REJECTED | Mechanism tournament (G family + Markov; N/C deferred to E008b) |
 | E009 | NOT_EXECUTABLE — upstream unavailable | Deshuffling Matrix blind test |
-| **E010** | **READY_TO_FREEZE_PLAN** | External decode-claim stress tests |
-| E008b | QUEUED (needs licensed natural-language corpus) | N/C planted controls on the E008 scorecard |
+| E010 | READY_TO_FREEZE_PLAN (after E008b) | External decode-claim stress tests |
+| **E008b** | **PLAN_FROZEN** | Specificity control: scorecard on meaningful Latin (Pliny NH 20–27, ITTB) poured into the VMS layouts; C family deferred to E008c |
 | E011 | DONE — DISCRIMINATING | Calibrated self-citation (copy rates matched on development net of chance matches) + explicit line-end mechanism, fresh preregistration and split |
 
 ## Unscheduled ideas (not preregistered, no claims)
