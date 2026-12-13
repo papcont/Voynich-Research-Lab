@@ -12,3 +12,11 @@
 | E008 | QUEUED | Mechanism tournament |
 | E009 | QUEUED | Deshuffling Matrix blind test |
 | E010 | QUEUED | External decode-claim stress tests |
+
+## Unscheduled ideas (not preregistered, no claims)
+
+| Idea | Note |
+|---|---|
+| Certified deductive exclusions (Lean 4) | For universal, finite claims of the form "no key in class K can produce property P" (family C exclusions, fixed-key output bounds). Python searches and emits a certificate; a small Lean checker verifies it, preferably by kernel `decide` rather than `native_decide`. Label results **MATHEMATICAL**, not empirical: a proof shows what follows from a definition, not that the definition models the VMS. Not for E007; parser and MDL invariants are better covered by property-based tests in Python. Candidate home: E010 or a new experiment. |
+| Meaningless-copy null vs edge effects | Do `voynich-scribe` outputs reproduce `y -> qo` (H003) and attachment pairs (H007)? Needs a fresh preregistration; see `external/repos.yml`. |
+| Generator line-position conflict | `voynich-testbench` reports that no tested generator reproduces held-out line-position effects; `voynich-scribe` claims line start/end forms. Candidate discriminating test for E008. |

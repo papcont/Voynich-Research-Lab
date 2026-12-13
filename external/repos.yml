@@ -26,6 +26,12 @@ repos:
     use: [four_slot_grammar, suffix_families, independent_replication_target]
     caveat: Published validator uses the proposed grammar's own entropy profile and a machine-specific path; independently reimplement and use external/held-out objectives.
     license_note: verify before copying code or data.
+    upstream_check: >-
+      2026-12-13: upstream HEAD 3515c7ac874cc610447cb0441e6a28b4ff467861 (2026-11-15).
+      p70_grammar_validation.py, p70_rules_canonical.json, README.md and voynich_section_map.json
+      are byte-identical (same blob ids) at pin and HEAD, so the E007 frozen pin stays valid.
+      Upstream added "Super Grammar v03/v04" certification tables (voynich_structure_evidence/supergrammar/):
+      a successor competitor, out of scope for E007. Pin ancestry not established (shallow fetch).
 
   - name: Voynich-Deshuffling-Matrix
     url: https://github.com/Halkosuoja/Voynich-Deshuffling-Matrix
@@ -75,3 +81,73 @@ repos:
     priority: ignore
     use: []
     caveat: Inspected README describes an unrelated Astro showcase, not manuscript research.
+
+  # --- Scouting 2026-12-13 (READMEs read only; nothing executed; all numbers are the authors' own claims, unverified) ---
+
+  - name: voynich-scribe
+    url: https://github.com/quimqu/voynich-scribe
+    pin: 87ad30da0a1b18a24a4a78f308301132b55577df
+    category: [structural_competitor, generator_null]
+    priority: very_high
+    use: [E008_G_family_competitor, meaningless_copy_null_for_edge_effects_H003_H007]
+    caveat: >-
+      Meaningless generator (local copy-and-mutate + glyph-by-glyph writing with two-glyph memory + positional rules).
+      Claims 81/88 own-battery measures; odd->even folio holdout 75/88 vs real odd-vs-even ceiling 78/88; passes
+      Parisel (arXiv 2604.19762) boundary signatures. Tables are learned from the text, and the 88-measure battery
+      is the author's own. Any use against our edge results needs a fresh preregistration; it must not be added
+      to the frozen E007 competitor set.
+    license_note: MIT (LICENSE file present); ZL3b-derived files carry their own terms.
+
+  - name: voynich-testbench
+    url: https://github.com/Frostbyrne/voynich-testbench
+    pin: a4755e881d96ff6dbc93cd76f14a57e0a1bb3639
+    category: [workflow_reference, cipher_competitor, methodology]
+    priority: high
+    use: [null_order_calibration, planted_cipher_power, line_position_generator_benchmark, E008]
+    caveat: >-
+      Claims that solver detection against an order-3 Markov null falls to chance even for simple substitution
+      (report planted-cipher power at the null order used), and that no tested generator reproduces held-out
+      line-position effects. That partly conflicts with voynich-scribe and is a candidate discriminating test.
+      Preregistered with logged amendments; Zenodo DOI.
+    license_note: MIT for code; data/zl_lines.jsonl is ZL3b-derived (stated CC0); verify before copying.
+
+  - name: voynich-swarm
+    url: https://github.com/Ayan-Bandyopadhyay/voynich-swarm
+    pin: 28b2b3438debb86120dbaf886ee877fdeb710763
+    category: [workflow_reference]
+    priority: medium
+    use: [seed_committed_hidden_page_scoring, declarative_claim_specs, red_team_protocol]
+    caveat: Borrow the workflow pattern (scorer never runs submitted code), not the verdicts.
+    license_note: MIT.
+
+  - name: voynich-ocr
+    url: https://github.com/Lemur-Labs/voynich-ocr
+    pin: 9ea9c550685114bdb0109402c5f221247d46433d
+    category: [transcription_uncertainty]
+    priority: medium
+    use: [uncertain_reading_confound_control_rule9, transliteration_disagreement_map]
+    caveat: Disagreement map between existing transliterations; it is not an independent transcription and does not unblock E007 R3.
+    license_note: Code MIT; writeup and generated outputs CC BY 4.0; transliterations not redistributed.
+
+  - name: voynich-case-files
+    url: https://github.com/Phuderoso/voynich-case-files
+    pin: fec4bf09049bf174d368214c488faa1ad53fd7a8
+    category: [methodology, low_priority_methodology]
+    priority: medium
+    use: [permutation_null_calibration_audit, glyph_position_rigidity_vs_generator]
+    caveat: >-
+      Their own C002 found the C001 label-permutation null gave 35-44% false positives (withdrawn); audit our
+      permutation nulls for the same failure. AI-run project; results are not peer-reviewed.
+    license_note: CC-BY-4.0.
+
+  - name: alxbouchard-voynich-research
+    url: https://github.com/alxbouchard/voynich-research
+    pin: 5509e719d0383b5112650db3a9451c01a992d0f6
+    category: [methodology, structural_competitor]
+    priority: medium_low
+    use: [negative_result_catalogue, masked_initials_result_relevant_to_H003, fixed_key_output_bound]
+    caveat: >-
+      51 phases / 85 studies, almost all negative; French. Exploratory claims include masked-initial prediction
+      (570 vs 361 of 1,193 lines) and a bound of at most 113 distinct outputs for a fixed 26-unit key over 826 forms.
+      Not independently reviewed.
+    license_note: NO repository-wide license declared (NOTICE.md). Read only; do not copy code, data or text.
