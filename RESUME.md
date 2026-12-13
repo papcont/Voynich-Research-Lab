@@ -30,18 +30,18 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E008b_latin_specificity_control` — **COMPLETED, BOTH_SPECIFIC** (2026-12-13; plan `708b9ac`, code `d06c80e`, validator PASS). Pliny NH 20–27 and UD Latin ITTB were poured into the VMS layouts and scored with the E008/E011 scorecard (I2 excluded, α = 0.05/12).
+`E008c_c_family_encoding_control` — **COMPLETED, ALL_SPECIFIC** (2026-12-13; plan `d300c17`, code `1b75b38`, validator PASS). Three frozen encodings of the E008b Latin streams were tested: C1 vowel-homophonic, C2 verbose 2-glyph and C3 contraction.
 
-- G5 is REJECTED on both Latin corpora (mainly I7 near-repeats), so H015 is SUPPORTED. The prediction was wrong.
-- Latin near-repeats are 3–5 % (about chance). The VMS has 20–25 %, which G5 matches.
-- Raw Latin texts: `python scripts/fetch_latin_controls.py` (gitignored `data/raw/`).
+- G5 is rejected in all 6 cells, so H016 is FALSIFIED. The prediction was wrong.
+- Near-repeat density reaches at most 0.107. The VMS has 0.20–0.25.
 
 ## Active frontier
 
-`E008c_c_family_encoding_control` — **PLAN_FROZEN** (2026-12-13). Three frozen encodings (C1 vowel-homophonic, C2 verbose 2-glyph, C3 contraction) of the E008b Latin streams, same pipeline; H016. Next: implement run.py/validate.py, commit pre-reveal, run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Queued: **E008d**, meaning-preserving mechanisms aiming at VMS near-repeat density, with schemes fixed before computing their I7.
 
 ## Previously completed
 
+- `E008c_c_family_encoding_control` — ALL_SPECIFIC (3 encodings of Latin still rejected; near-repeat density far below VMS; H016 falsified).
 - `E008b_latin_specificity_control` — BOTH_SPECIFIC (scorecard rejects G5 on meaningful Latin via near-repeat density; H015 supported).
 - `E011_calibrated_selfcitation_line_end` — DISCRIMINATING (G5 passes all 13 pairs; closure-only fails line-end in B).
 - `E009_deshuffling_blind_test` — NOT_EXECUTABLE (pinned upstream no longer reachable; H010 untested).

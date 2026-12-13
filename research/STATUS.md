@@ -123,6 +123,19 @@ Pliny NH 20–27 and UD Latin ITTB were poured into the VMS A/B layouts.
 - This is not evidence of meaninglessness: one language, reflowed lines, no
   cipher controls yet (E008c queued).
 
-Active: **E008c** (PLAN_FROZEN) — three frozen C-family encodings (vowel-homophonic,
-verbose 2-glyph, contraction) of the same Latin passages; does any let G5 pass
-on both corpora (H016)? Then **E010** — external full-decode claim stress tests.
+E008c is **complete: all six cells SPECIFIC, H016 FALSIFIED** (2026-12-13;
+plan `d300c17`, code `1b75b38`, validator PASS; the prediction was wrong).
+Three frozen encodings of the same Latin passages were tested: vowel
+homophony, verbose two-glyph coding and contraction with a mark.
+
+- The scorecard still rejects G5 in every cell.
+- Near-repeat density rises at most to 0.107 (verbose coding lowers it). The
+  VMS has 0.20–0.25.
+- So far the VMS is the only text whose one-edit-neighbour density exceeds
+  what G5 produces by chance.
+- Family C is not excluded: only three schemes with one parameterisation each
+  were tested.
+
+Next frontier: **E010** — stress tests of external full-decode claims
+(READY_TO_FREEZE_PLAN). Queued: **E008d**, meaning-preserving mechanisms that
+might reach a near-repeat density of 20 % or more.

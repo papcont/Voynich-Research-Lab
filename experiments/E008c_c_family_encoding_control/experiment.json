@@ -1,7 +1,7 @@
 {
   "experiment_id": "E008c",
   "name": "c_family_encoding_control",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_CONTROL (encoded item values not computed before freeze; plaintext passages exposed in E008b, declared)",
   "question": "Does a frozen non-trivial encoding (homophonic, verbose, contraction) of meaningful Latin let the calibrated local generator G5 pass the local scorecard?",
@@ -62,5 +62,10 @@
     "E011_run": "15c935f",
     "E008b_run": "d06c80e"
   },
-  "claim_ceiling": "Scheme X applied to reflowed Latin does / does not let G5 pass the local scorecard; not evidence the VMS uses that scheme; no decipherment."
+  "claim_ceiling": "Scheme X applied to reflowed Latin does / does not let G5 pass the local scorecard; not evidence the VMS uses that scheme; no decipherment.",
+  "result": "ALL_SPECIFIC",
+  "H016": "FALSIFIED",
+  "plan_commit": "d300c17",
+  "pre_reveal_code_commit": "1b75b38",
+  "amendments": []
 }
