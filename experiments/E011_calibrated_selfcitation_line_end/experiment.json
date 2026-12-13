@@ -45,5 +45,8 @@
       20261237
     ]
   },
-  "claim_ceiling": "Mechanism-level: a local line-end closure can/cannot generate the line-final shift; calibrated self-citation does/does not reproduce the scorecard. No semantics."
+  "claim_ceiling": "Mechanism-level: a local line-end closure can/cannot generate the line-final shift; calibrated self-citation does/does not reproduce the scorecard. No semantics.",
+  "amendments": [
+    "PREFLIGHT_AMENDMENT_001.md"
+  ]
 }
