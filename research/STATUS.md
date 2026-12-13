@@ -123,5 +123,6 @@ Pliny NH 20–27 and UD Latin ITTB were poured into the VMS A/B layouts.
 - This is not evidence of meaninglessness: one language, reflowed lines, no
   cipher controls yet (E008c queued).
 
-Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN).
+Active: **E008c** (PLAN_FROZEN) — three frozen C-family encodings (vowel-homophonic,
+verbose 2-glyph, contraction) of the same Latin passages; does any let G5 pass
+on both corpora (H016)? Then **E010** — external full-decode claim stress tests.

@@ -1,0 +1,66 @@
+{
+  "experiment_id": "E008c",
+  "name": "c_family_encoding_control",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-13",
+  "evidence_class": "FROZEN_CONTROL (encoded item values not computed before freeze; plaintext passages exposed in E008b, declared)",
+  "question": "Does a frozen non-trivial encoding (homophonic, verbose, contraction) of meaningful Latin let the calibrated local generator G5 pass the local scorecard?",
+  "hypotheses": [
+    "H016"
+  ],
+  "inputs": "identical to E008b (Pliny NH 20-27; UD Latin ITTB train; VMS ZL3b layout only)",
+  "schemes": [
+    "C1_HOMOPHONIC",
+    "C2_VERBOSE",
+    "C3_ABBREV"
+  ],
+  "holdout": null,
+  "metrics": [
+    "I1_EDGE_MI",
+    "I3_LINE_START_JSD",
+    "I4_LINE_END_JSD",
+    "I5_LEN_MEAN",
+    "I6_EXACT_REPEAT",
+    "I7_NEAR_REPEAT"
+  ],
+  "nulls": [
+    "G0_bag (power anchor)",
+    "G1_2",
+    "G3S_selfcitation_place_rules",
+    "G1_2E",
+    "G5_calibrated_selfcitation_closure"
+  ],
+  "alpha": "0.05/12 per (scheme, corpus) cell",
+  "seeds": {
+    "generation": [
+      20261260,
+      20261261,
+      20261262,
+      20261263,
+      20261264
+    ],
+    "bootstrap": 20261265,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ],
+    "homophone_choice": [
+      20261270,
+      20261271
+    ],
+    "verbose_table": 20261271
+  },
+  "seed": 20261260,
+  "reused_code": {
+    "E008_run": "c1529a4",
+    "E011_run": "15c935f",
+    "E008b_run": "d06c80e"
+  },
+  "claim_ceiling": "Scheme X applied to reflowed Latin does / does not let G5 pass the local scorecard; not evidence the VMS uses that scheme; no decipherment."
+}

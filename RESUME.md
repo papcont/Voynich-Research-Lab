@@ -38,7 +38,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Queued: **E008c**, C-family encodings of the same Latin, testing whether they raise one-edit-neighbour density to VMS levels.
+`E008c_c_family_encoding_control` — **PLAN_FROZEN** (2026-12-13). Three frozen encodings (C1 vowel-homophonic, C2 verbose 2-glyph, C3 contraction) of the E008b Latin streams, same pipeline; H016. Next: implement run.py/validate.py, commit pre-reveal, run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
 
 ## Previously completed
 
