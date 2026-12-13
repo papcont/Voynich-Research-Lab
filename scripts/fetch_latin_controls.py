@@ -1,7 +1,7 @@
-"""Fetch the E008b Latin control texts at pinned commits and verify their identity.
+"""Fetch the E008b-d natural-language control texts at pinned commits and verify their identity.
 
 Writes to data/raw/ (gitignored). Licences: Perseus CC BY-SA 4.0; UD_Latin-ITTB
-CC BY-NC-SA 3.0 (non-commercial research only). Source text is never committed.
+CC BY-NC-SA 3.0 (non-commercial research only); UD_Vietnamese-VTB CC BY-SA 4.0. Source text is never committed.
 """
 from __future__ import annotations
 
@@ -17,6 +17,12 @@ SOURCES = [
     ("https://raw.githubusercontent.com/UniversalDependencies/UD_Latin-ITTB/16cc97fce6969cdec628544c57194938281fbcdf/"
      "la_ittb-ud-train.conllu",
      "la_ittb-ud-train.conllu", "710eb569fcc14184ad8340dfb0a92759b666275d"),
+] + [
+    ("https://raw.githubusercontent.com/UniversalDependencies/UD_Vietnamese-VTB/fa7130860b65db9db342542c51dc57badd30fa9e/"
+     + name, name, blob)
+    for name, blob in (("vi_vtb-ud-train.conllu", "b9770becafcda80e7dd432151c19e65ed4fff852"),
+                       ("vi_vtb-ud-dev.conllu", "aa3e2b59e85c8c54c28ea9f8da814f1368b63f80"),
+                       ("vi_vtb-ud-test.conllu", "29cfccf7bc782829f77d039db5d906157a747ae6"))
 ]
 
 

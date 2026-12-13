@@ -32,3 +32,21 @@ sources:
     license: CC BY-NC-SA 3.0 (LICENSE.txt); non-commercial research use only
     local_path: data/raw/la_ittb-ud-train.conllu
     redistribution: do_not_commit (derived statistics only)
+  ud_vietnamese_vtb:
+    role: E008d_natural_language_control
+    work: Vietnamese UD treebank (VLSP constituent treebank conversion), news genre
+    upstream_repository: UniversalDependencies/UD_Vietnamese-VTB
+    upstream_commit: fa7130860b65db9db342542c51dc57badd30fa9e
+    files:
+      - upstream_path: vi_vtb-ud-train.conllu
+        upstream_git_blob_sha1: b9770becafcda80e7dd432151c19e65ed4fff852
+        sha256: 1df180722db99b724f7368aca50597133bee28606de3394cd8d12a57da89978d
+      - upstream_path: vi_vtb-ud-dev.conllu
+        upstream_git_blob_sha1: aa3e2b59e85c8c54c28ea9f8da814f1368b63f80
+        sha256: 0b779257b9225575b3b30e15d64cc4ef9945a77f8cceb9f92d794b483a2752dd
+      - upstream_path: vi_vtb-ud-test.conllu
+        upstream_git_blob_sha1: 29cfccf7bc782829f77d039db5d906157a747ae6
+        sha256: abc1b0ea98661bbb494a8c0da123ba2fe1a3ef71322c380fe66468884d9b4285
+    license: CC BY-SA 4.0 (LICENSE.txt; README "License: CC BY-SA 4.0")
+    local_path: data/raw/ (same file names)
+    redistribution: do_not_commit (derived statistics only)
