@@ -1,0 +1,14 @@
+{
+  "experiment_id": "E010",
+  "name": "external_claim_stress_tests",
+  "status": "NOT_EXECUTABLE",
+  "result": "NOT_EXECUTABLE",
+  "audited_utc": "2026-12-14",
+  "hypotheses": [],
+  "claims": {
+    "Voynich-Deshuffling-Matrix": "NOT_EXECUTABLE (unavailable)",
+    "manuscript-phoneme-decipher": "EXCLUDED (suspected lure)",
+    "voynichmanuscriptdecoded.github.io": "NOT_EXECUTABLE (no in-repo mapping; Google Sheets; no licence)"
+  },
+  "claim_ceiling": "Executability only; nothing about the truth of any decode."
+}

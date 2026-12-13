@@ -136,8 +136,19 @@ homophony, verbose two-glyph coding and contraction with a mark.
 - Family C is not excluded: only three schemes with one parameterisation each
   were tested.
 
-Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN). E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
+E010 is **NOT_EXECUTABLE** (2026-12-14).
+
+- None of the three pinned semantic-claim repositories has a fixed, pinned
+  and licensed mapping.
+- `manuscript-phoneme-decipher` is excluded as a suspected lure: an
+  automated commit-padding workflow, a promised engine that is absent, and
+  download buttons.
+- `voynichmanuscriptdecoded` keeps its key in Google Sheets only and has no
+  licence.
+- The stress protocol S1–S4 is frozen for any future claim.
+
+**State: BLOCKED pending a human choice of the next frontier.** The options
+are listed in `RESEARCH_STATE.json`. E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
 plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 
 - An abjad of ITTB Latin reaches **VMS-level near-repeat density** (22–24 %),
@@ -162,5 +173,16 @@ R1 shrinks the boundary tables, R2 applies the closure only to new words.
   robustness across a preregistered family of implementations (optional
   E008f).
 
-Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN).
+E010 is **NOT_EXECUTABLE** (2026-12-14).
+
+- None of the three pinned semantic-claim repositories has a fixed, pinned
+  and licensed mapping.
+- `manuscript-phoneme-decipher` is excluded as a suspected lure: an
+  automated commit-padding workflow, a promised engine that is absent, and
+  download buttons.
+- `voynichmanuscriptdecoded` keeps its key in Google Sheets only and has no
+  licence.
+- The stress protocol S1–S4 is frozen for any future claim.
+
+**State: BLOCKED pending a human choice of the next frontier.** The options
+are listed in `RESEARCH_STATE.json`.

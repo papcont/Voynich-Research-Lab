@@ -30,18 +30,25 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E008e_g5_artefact_repair` — **COMPLETED, VMS_FIT_LOST** (2026-12-14; plan `4d35802`, code `ead352e`, validator PASS). H018 FALSIFIED.
+`E010_external_claim_stress_tests` — **NOT_EXECUTABLE** (2026-12-14). Audit: `audit.py` → `results.json`, validator PASS.
 
-- The repaired G5R (R1 boundary shrinkage + R2 closure on new words only) is rejected on all 14 controls and on the VMS.
-- The original G5 replicates under fresh seeds.
-- The VMS-vs-control contrast is implementation-fragile.
+- No pinned semantic claim has an executable, pinned and licensed mapping.
+- One repository is excluded as a suspected lure (do not download from it).
+- The stress protocol S1–S4 is frozen for future claims.
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Optional (human decision): **E008f**, a robustness family of generator implementations.
+**BLOCKED: human choice needed.** All preregistered roadmap items are done or not executable. Options, from `RESEARCH_STATE.json` `blocked_reason`:
+
+- (a) E008f, a generator robustness family;
+- (b) a voynich-scribe meaningless-copy null vs the edge effects;
+- (c) a test of the line-position generator conflict;
+- (d) line-preserving natural-language controls;
+- (e) Lean-certified cipher-class exclusions.
 
 ## Previously completed
 
+- `E010_external_claim_stress_tests` — NOT_EXECUTABLE (no executable pinned decode; one lure repo excluded).
 - `E008e_g5_artefact_repair` — VMS_FIT_LOST (repaired generator fails the VMS too; G5 contrast implementation-fragile; H018 falsified).
 - `E008d_dense_neighbourhood_controls` — ALL_SPECIFIC (abjad reaches VMS-level density; rejection thin; H017 falsified).
 - `E008c_c_family_encoding_control` — ALL_SPECIFIC (3 encodings of Latin still rejected; near-repeat density far below VMS; H016 falsified).

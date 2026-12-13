@@ -11,7 +11,7 @@
 | E007 | DONE — REPRODUCED_BUT_NOT_VALIDATED | Independent P70 grammar replication |
 | E008 | DONE — ALL_REJECTED | Mechanism tournament (G family + Markov; N/C deferred to E008b) |
 | E009 | NOT_EXECUTABLE — upstream unavailable | Deshuffling Matrix blind test |
-| **E010** | **READY_TO_FREEZE_PLAN** | External decode-claim stress tests |
+| E010 | NOT_EXECUTABLE — no pinned, licensed, executable mapping | External decode-claim stress tests; stress protocol S1–S4 frozen for future claims; one repo excluded as suspected lure |
 | E008b | DONE — BOTH_SPECIFIC (H015 supported) | Specificity control: scorecard on meaningful Latin (Pliny NH 20–27, ITTB) poured into the VMS layouts; G5 rejected on Latin via near-repeat density |
 | E008c | DONE — ALL_SPECIFIC (H016 falsified) | C-family controls: vowel-homophonic / verbose 2-glyph / contraction encodings of the same Latin; near-repeat density rises at most to 0.107 vs VMS 0.20–0.25; G5 still rejected |
 | E008d | DONE — ALL_SPECIFIC (H017 falsified) | Dense-neighbourhood controls: abjad of ITTB reaches VMS-level near-repeat density but G5 still (thinly) rejected; Vietnamese density low; I1 overshoot is the most common G5 failure |

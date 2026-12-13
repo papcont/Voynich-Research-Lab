@@ -58,6 +58,10 @@ repos:
     priority: low
     use: [adversarial_claim_stress_test]
     caveat: README describes engine/lexicon/validation directories, but inspected root exposes only static/site files and README; reproducibility claims unverified.
+    security_note: >-
+      E010 audit 2026-12-14: SUSPECTED LURE. Hourly scheduled workflow commits random-message timestamp updates
+      (>1,300 padding commits); promised engine/lexicon absent; repeated "Download" buttons to a Pages site.
+      Do NOT download or run anything from it. Excluded from all experiments.
 
   - name: voynichmanuscriptdecoded.github.io
     url: https://github.com/VoynichManuscriptDecoded/voynichmanuscriptdecoded.github.io
@@ -66,6 +70,9 @@ repos:
     priority: low
     use: [external_full_decode_stress_test]
     caveat: Static site claims a Medici/medical/fertility decode and embeds external sheets; no accepted reproducible decoding algorithm observed.
+    availability: >-
+      E010 audit 2026-12-14: NOT_EXECUTABLE. Glyph key and data only in embedded Google Sheets/Drive (unpinnable);
+      no licence file; HEAD d06a6d7 adds third-party report PDFs stating packages are "available on request".
 
   - name: MKUFT
     url: https://github.com/mark45cdo-mkuft/MKUFT

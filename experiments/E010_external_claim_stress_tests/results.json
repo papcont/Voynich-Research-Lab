@@ -1,0 +1,80 @@
+{
+  "experiment_id": "E010",
+  "audit_utc": "2026-12-13T21:37:11+00:00",
+  "rule": "PLAN.md section 2 (E1 in-repo fixed mapping; E2 no unpinnable externals; E3 licence)",
+  "claims": {
+    "Voynich-Deshuffling-Matrix": {
+      "pin": "36b747b69d830ac77300b7eacecb6ec5a3f887cd",
+      "inspection": null,
+      "verdict": "NOT_EXECUTABLE",
+      "reasons": [
+        "UPSTREAM_UNAVAILABLE (E009, 2026-12-13); no vendored copy"
+      ]
+    },
+    "manuscript-phoneme-decipher": {
+      "pin": "f50d92fde9ceb774a466029663fb7628229a5821",
+      "inspection": {
+        "pin_present": true,
+        "head": "5e5426001a61ec11a126d7f46e77c79d81c3f3a8",
+        "commits_in_clone": 1367,
+        "n_files_at_pin": 6,
+        "code_files": [],
+        "data_files": [],
+        "workflow_files": [
+          ".github/workflows/KVVXAfvhgfFo.yml"
+        ],
+        "licence_files": [],
+        "external_hosts": [
+          "okesipoke.github.io",
+          "opensource.org",
+          "raw.githubusercontent.com"
+        ],
+        "workflow_is_scheduled_commit_bot": true,
+        "image_files": 2
+      },
+      "verdict": "EXCLUDED",
+      "reasons": [
+        "EXCLUDED_SUSPECTED_LURE: scheduled workflow writing commits, no code despite README promising an engine; download button links not followed",
+        "E1 fails: no code or data mapping tracked at pin",
+        "E3 fails: no licence file at pin"
+      ]
+    },
+    "voynichmanuscriptdecoded.github.io": {
+      "pin": "e374aeb7336f6e742174c14825b821ea10450850",
+      "inspection": {
+        "pin_present": true,
+        "head": "d06a6d73b051fdf97c065ad116c46b0eebf3330d",
+        "commits_in_clone": 1091,
+        "n_files_at_pin": 224,
+        "code_files": [],
+        "data_files": [],
+        "workflow_files": [],
+        "licence_files": [],
+        "external_hosts": [
+          "asset-manager--kris264.replit.app",
+          "docs.google.com",
+          "drive.google.com",
+          "independent.academia.edu",
+          "play.google.com",
+          "voynichmanuscriptdecoded.com",
+          "web.facebook.com",
+          "www.google.com",
+          "www.googletagmanager.com",
+          "www.reddit.com",
+          "www.tiktok.com",
+          "www.youtube.com",
+          "youtube.com"
+        ],
+        "workflow_is_scheduled_commit_bot": false,
+        "image_files": 173
+      },
+      "verdict": "NOT_EXECUTABLE",
+      "reasons": [
+        "E1 fails: no code or data mapping tracked at pin",
+        "E2 fails: mapping/data referenced only via unpinnable external hosts: docs.google.com, drive.google.com",
+        "E3 fails: no licence file at pin"
+      ]
+    }
+  },
+  "outcome": "NOT_EXECUTABLE"
+}
