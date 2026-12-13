@@ -37,7 +37,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Queued: **E008d**, meaning-preserving mechanisms aiming at VMS near-repeat density, with schemes fixed before computing their I7.
+`E008d_dense_neighbourhood_controls` — **PLAN_FROZEN** (2026-12-13). D1 contraction + homophony and D2 abjad on the E008b Latin streams; D3 natural Vietnamese (UD VTB, CC BY-SA 4.0; fetch with `scripts/fetch_latin_controls.py`), two disjoint samples; H017. Next: implement run.py/validate.py, commit pre-reveal, run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
 
 ## Previously completed
 

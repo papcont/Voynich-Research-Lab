@@ -1,0 +1,87 @@
+{
+  "experiment_id": "E008d",
+  "name": "dense_neighbourhood_controls",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-13",
+  "evidence_class": "FROZEN_CONTROL (no E008d item value computed before freeze; mechanisms selected knowing E008c I7 levels, declared)",
+  "question": "Can a meaning-preserving dense-neighbourhood mechanism (contraction+homophony, abjad, natural Vietnamese) let G5 pass the local scorecard?",
+  "hypotheses": [
+    "H017"
+  ],
+  "mechanisms": {
+    "D1_CONTRACT_HOMO": [
+      "PLINY",
+      "ITTB"
+    ],
+    "D2_ABJAD": [
+      "PLINY",
+      "ITTB"
+    ],
+    "D3_VIETNAMESE": [
+      "VI1",
+      "VI2"
+    ]
+  },
+  "inputs": [
+    {
+      "source": "E008b Latin streams (Pliny NH 20-27; UD Latin ITTB train)"
+    },
+    {
+      "source": "data/raw/vi_vtb-ud-{train,dev,test}.conllu",
+      "upstream": "UniversalDependencies/UD_Vietnamese-VTB@fa7130860b65db9db342542c51dc57badd30fa9e",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "source": "data/raw/ZL3b-n.txt",
+      "use": "layout only"
+    }
+  ],
+  "holdout": null,
+  "metrics": [
+    "I1_EDGE_MI",
+    "I3_LINE_START_JSD",
+    "I4_LINE_END_JSD",
+    "I5_LEN_MEAN",
+    "I6_EXACT_REPEAT",
+    "I7_NEAR_REPEAT"
+  ],
+  "nulls": [
+    "G0_bag (power anchor)",
+    "G1_2",
+    "G3S_selfcitation_place_rules",
+    "G1_2E",
+    "G5_calibrated_selfcitation_closure"
+  ],
+  "alpha": "0.05/12 per cell",
+  "seeds": {
+    "generation": [
+      20261280,
+      20261281,
+      20261282,
+      20261283,
+      20261284
+    ],
+    "bootstrap": 20261285,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ],
+    "homophone_choice": {
+      "PLINY": 20261290,
+      "ITTB": 20261291
+    }
+  },
+  "seed": 20261280,
+  "reused_code": {
+    "E008_run": "c1529a4",
+    "E011_run": "15c935f",
+    "E008b_run": "d06c80e"
+  },
+  "claim_ceiling": "Mechanism X on these texts does / does not let G5 pass the local scorecard at near-repeat density Y; not evidence the VMS uses it; no decipherment."
+}

@@ -137,5 +137,6 @@ homophony, verbose two-glyph coding and contraction with a mark.
   were tested.
 
 Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN). Queued: **E008d**, meaning-preserving mechanisms that
-might reach a near-repeat density of 20 % or more.
+(READY_TO_FREEZE_PLAN). Active: **E008d** (PLAN_FROZEN), dense-neighbourhood controls (D1
+contraction + homophony, D2 abjad, D3 natural Vietnamese): can any of them let G5
+pass (H017)?
