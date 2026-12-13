@@ -40,7 +40,7 @@ Retained structural observations:
 
 ## Active frontier
 
-`E008_mechanism_competition` — **READY_TO_FREEZE_PLAN** (draft only). The next cycle audits the draft and freezes `PLAN.md` without computing results. Inputs: E007 benchmark machinery (`voynichlab.mdl`, `p70`), the 2026-12-13 scouting in `external/repos.yml` (voynich-scribe, voynich-testbench), and the unscheduled ideas in `ROADMAP.md`.
+`E008_mechanism_competition` — **PLAN_FROZEN** (see `experiments/E008_mechanism_competition/PLAN.md`). Eight entrants (G0 bag, G1_1–3 char Markov, G2 token bigram, G3 self-citation, G3S self-citation + place rules, G4 P70 slots), seven items (edge MI, y→qo, line-start/-end JSD, length, exact/near repeat), per Currier language. Stage 1 (D1→D2, development only) selects informative items and is committed before Stage 2 (development→holdout). Hypotheses H011 (G3S sufficient) and H012 (Markov ≤3 insufficient). N/C deferred to E008b. No metric computed. Inputs: E007 benchmark machinery (`voynichlab.mdl`, `p70`), the 2026-12-13 scouting in `external/repos.yml` (voynich-scribe, voynich-testbench), and the unscheduled ideas in `ROADMAP.md`.
 
 ## Previously completed
 

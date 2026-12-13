@@ -72,8 +72,10 @@ specific to P70 is 0.92 bits/token over A8. This is NON-PROSPECTIVE (P70 was
 built on the whole VMS). The section-P exception is exploratory and may not
 redefine the gate.
 
-Next frontier: **E008** — common-scorecard mechanism tournament
-(`READY_TO_FREEZE_PLAN`; draft only, no metric computed). The 2026-12-13
+Next frontier: **E008** — generator falsification scorecard (**PLAN_FROZEN**
+2026-12-13; H011 skribe-class sufficiency, H012 Markov insufficiency; two-stage
+design: development-only informativeness stage, then holdout; N/C deferred to
+E008b; no metric computed). The 2026-12-13
 scouting adds concrete G-family competitors (`voynich-scribe` copy-and-mutate
 generator) and a methodological constraint (`voynich-testbench`: null order
 decides solver detection). See `external/repos.yml`.

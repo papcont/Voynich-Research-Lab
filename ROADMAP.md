@@ -9,7 +9,7 @@
 | E005 | HISTORICAL_EXPLORATORY | Attached vs spaced final discovery |
 | E006 | DONE — INCONCLUSIVE_UNDERPOWERED | Canonical final-chain holdout test |
 | E007 | DONE — REPRODUCED_BUT_NOT_VALIDATED | Independent P70 grammar replication |
-| **E008** | **READY_TO_FREEZE_PLAN** | Mechanism tournament |
+| **E008** | **PLAN_FROZEN** | Mechanism tournament (G family + Markov; N/C deferred to E008b) |
 | E009 | QUEUED | Deshuffling Matrix blind test |
 | E010 | QUEUED | External decode-claim stress tests |
 

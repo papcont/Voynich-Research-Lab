@@ -1,0 +1,72 @@
+{
+  "experiment_id": "E008",
+  "name": "mechanism_competition",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-13",
+  "evidence_class": "FROZEN_HOLDOUT (folio split; corpus previously explored)",
+  "question": "Do specific generation mechanisms trained on development folios reproduce a frozen structural scorecard on held-out folios within the real-text ceiling?",
+  "scope": "G family + shallow Markov only; N and C DEFERRED to E008b (no licensed natural-language corpus fixed)",
+  "hypotheses": [
+    "H011",
+    "H012"
+  ],
+  "inputs": [
+    {
+      "source": "data/raw/ZL3b-n.txt",
+      "identity": "upstream_git_blob_sha1:2a4533ab9bdfa85db9bad602d590978953055df1"
+    }
+  ],
+  "population_rule": "running-text loci, Currier A/B, lines with all tokens strict (lines with any uncertain token dropped)",
+  "split": {
+    "fn": "int(sha256(('E008:'+folio.lower())).hexdigest(),16)%5",
+    "development": [
+      0,
+      1,
+      2
+    ],
+    "holdout": [
+      3,
+      4
+    ],
+    "power_halves": "int(sha256(('E008-POWER:'+folio.lower())).hexdigest(),16)%2 -> D1={0}, D2={1}"
+  },
+  "entrants": [
+    "G0_bag",
+    "G1_1",
+    "G1_2",
+    "G1_3",
+    "G2_token_bigram",
+    "G3_selfcitation",
+    "G3S_selfcitation_place_rules",
+    "G4_p70_slots"
+  ],
+  "items": [
+    "I1_EDGE_MI",
+    "I2_EDGE_Y_QO",
+    "I3_LINE_START_JSD",
+    "I4_LINE_END_JSD",
+    "I5_LEN_MEAN",
+    "I6_EXACT_REPEAT",
+    "I7_NEAR_REPEAT"
+  ],
+  "seeds": {
+    "generation": [
+      20261214,
+      20261215,
+      20261216,
+      20261217,
+      20261218
+    ],
+    "bootstrap": 20261219
+  },
+  "bootstrap_resamples": 2000,
+  "dependency_unit": "folio",
+  "decision": "FAIL iff paired folio-bootstrap CI(1-alpha) of D excludes 0 AND |D|>|C_ref|; Stage1 (D1->D2, alpha=0.05/14) selects informative (item,lang); Stage2 (dev->holdout, alpha=0.05/#informative): REJECTED iff >=1 informative failure",
+  "outcome_labels": [
+    "DISCRIMINATING",
+    "ALL_REJECTED",
+    "NONE_REJECTED",
+    "INCONCLUSIVE_UNDERPOWERED"
+  ],
+  "claim_ceiling": "Implementation-level sufficiency/insufficiency for the scorecard at this power; not meaninglessness, not language, not decipherment."
+}

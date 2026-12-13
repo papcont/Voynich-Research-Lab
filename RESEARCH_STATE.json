@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T20:10:00Z",
-  "status": "READY_TO_FREEZE_PLAN",
+  "updated_utc": "2026-12-13T20:40:00Z",
+  "status": "PLAN_FROZEN",
   "active_experiment": "E008_mechanism_competition",
-  "next_action": "Audit experiments/E008_mechanism_competition/PLAN_DRAFT.md and freeze an executable, falsifiable PLAN.md (claim, scope, prediction, falsification, nulls with stated Markov order and planted-signal power, degrees of freedom, selection rule, dependency unit = folio, claim ceiling). Fix the scorecard metrics, the generator set (at least: order-k character Markov, copy-and-mutate generator reimplemented from the voynich-scribe description, P70-slot generator) and a fresh folio split domain-separated from E006/E007 BEFORE computing any E008 target. Do not import external outputs as gold. Commit the freeze without computing results.",
+  "next_action": "Implement frozen E008 PLAN.md: run.py with --stage 1 (train D1 -> evaluate D2, per Currier language; write stage1.json with informative (item,lang) list) and --stage 2 (refuses unless stage1.json is committed; train on development -> evaluate holdout), plus independent validate.py. Commit run.py/validate.py and any pre-reveal amendment BEFORE running stage 1; commit stage1.json BEFORE stage 2. Write results.json before REPORT.md. Do not change entrants, items, seeds, alpha or decision rule.",
   "blocked_reason": null,
   "last_completed_experiment": "E007_p70_replication",
   "last_completed_result": "REPRODUCED_BUT_NOT_VALIDATED",
