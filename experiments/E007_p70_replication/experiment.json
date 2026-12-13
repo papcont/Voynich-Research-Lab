@@ -1,7 +1,7 @@
 {
   "experiment_id": "E007",
   "name": "p70_replication",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "amendments": [
     "PREFLIGHT_AMENDMENT_001.md",
     "PREFLIGHT_AMENDMENT_002.md"
@@ -156,5 +156,8 @@
     "order": "folios by Python sorted() of folio id, file order within folio; file order descriptive only",
     "R1_population": "primary = running-text strict tokens; all strict tokens descriptive",
     "bootstrap": "folio-level, 2000 resamples, seed 20261213, descriptive only"
-  }
+  },
+  "result": "REPRODUCED_BUT_NOT_VALIDATED",
+  "first_reveal_utc": "2026-12-13T19:55:36Z",
+  "pre_reveal_code_commit": "6e26c74"
 }

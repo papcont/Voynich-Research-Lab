@@ -58,15 +58,22 @@ same-chain co-occurrence is simply too rare in ZL3b to power this test. No
 grammar/threshold tuning is permitted on this revealed holdout; a powered
 retest would require a separate preregistration.
 
-Next frontier: **E007** — independent P70 4-slot grammar replication
-(**PLAN_FROZEN**). Upstream `Voynichdecomp` audited at the pinned commit: the
-published spec is dual-layer — a compact closed-inventory longest-match parser
-(reconstructible; we reimplement it) plus a 210-rule section-weighted
-`p70_rules_canonical.json` (not reconstructible; not implemented, optional fixed
-input only). Their validator targets P70's own entropy profile (10.311 bits) and
-zero residual is a chain-rule identity — both rejected as evidence. P70 used
-ZL_ivtff_2b, we use ZL3b, so reproduction is approximate. Primary benchmark is a
-prequential KT description-length (bits/surface-token) with an identical
-estimator + char-escape for P70 and competitors A0–A8; the folio split is only a
-common comparison surface (P70 is **non-prospective** — built on the whole VMS).
-No E007 metric is computed yet. R3 (independent transcription) is DEFERRED.
+E007 is **complete: REPRODUCED_BUT_NOT_VALIDATED** (first reveal 2026-12-13,
+pre-reveal code `6e26c74`, independent `validate.py` PASS). The published P70
+layer-A parser reproduces on ZL3b (R1). Under the frozen prequential KT
+benchmark it has the lowest description length overall (15.033 bits/token vs
+whole-token 16.906), beats every tested segmentation by ≥0.18 bits/token in 5/5
+cross-fitted folds, and is lowest in Currier A, Currier B and sections S, H, B.
+It is **not** lowest in section P, where the no-suffix variant A6 is 0.073
+lower, so gate 5 fails and H009 ("uniquely explanatory") is not supported. About
+half of the gain over the whole-token code is generic: a random lossless 4-cut
+matched to P70's slot lengths (A8) already saves 0.95 bits/token, and the part
+specific to P70 is 0.92 bits/token over A8. This is NON-PROSPECTIVE (P70 was
+built on the whole VMS). The section-P exception is exploratory and may not
+redefine the gate.
+
+Next frontier: **E008** — common-scorecard mechanism tournament
+(`READY_TO_FREEZE_PLAN`; draft only, no metric computed). The 2026-12-13
+scouting adds concrete G-family competitors (`voynich-scribe` copy-and-mutate
+generator) and a methodological constraint (`voynich-testbench`: null order
+decides solver detection). See `external/repos.yml`.

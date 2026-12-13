@@ -30,25 +30,21 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E006_canonical_sequence_holdout` — **COMPLETED, INCONCLUSIVE_UNDERPOWERED** (first reveal 2026-08-31, seed 20260831).
+`E007_p70_replication` — **COMPLETED, REPRODUCED_BUT_NOT_VALIDATED** (first reveal 2026-12-13T19:55:36Z, pre-reveal code `6e26c74`, Amendments 001+002, independent validator PASS).
 
-On the frozen hash holdout (folds 3–4, 88 folios) only 1 k=2 canonical chain (`ok|al|or`) met the ≥2-fused-and-≥2-spaced threshold, below the preregistered power floor of 3. The frozen design computes no target JSD below that floor, so **H008 is unresolved** (neither supported nor falsified); N2 would also have been degenerate. See `experiments/E006_canonical_sequence_holdout/results.json` and `REPORT.md`. The revealed holdout must not be tuned (no widening grammar, no lowering thresholds); a powered retest needs a fresh preregistration.
+- R1 REPRODUCED on ZL3b: non-degenerate 99.6 %, empty core 55.3 % (published 52.7), total chain entropy 10.113 (published 10.311). The zero residual is an identity.
+- R2: P70 has the lowest prequential KT description length overall (15.033 bits/token; A0 16.906). It beats A1, A2, A3, A5, A6, A7, A8 by ≥0.18 bits/token in 5/5 folds and is lowest in Currier A, B and sections S, H, B.
+- **Gate 5 fails in section P** (A6 no-suffix lower by 0.073), so H009 "uniquely explanatory" is not supported.
+- A random matched 4-cut (A8) already gains 0.95 bits/token over the whole token; the P70-specific gain is 0.92 over A8.
+- The result is NON-PROSPECTIVE. The section-P exception is exploratory.
 
 ## Active frontier
 
-`E007_p70_replication` — **status PLAN_FROZEN** (see `experiments/E007_p70_replication/PLAN.md` + `experiment.json`).
-
-Upstream `Voynichdecomp` audited @ `4f8a1117…`. Frozen design, three separated arms:
-- **R1** (`EXTERNAL_REPLICATION`): reimplement the published closed-inventory longest-match parser (layer A: 8 prefixes, 9 gallows, 33 suffixes/7 families, core=residual, ch/sh as prefixes) and check approximate reproduction of P70 structural values on ZL3b. The 210-rule `p70_rules_canonical.json` (layer B) is **not** implemented; `enriched_records` is **never** gold/training.
-- **R2** (`EXTERNAL_MODEL_EVALUATION`): primary = prequential KT description-length (bits/surface-token), identical estimator + char-escape for P70 and competitors A0–A8; gate = beat A0 and every non-deferred competitor by ≥0.05 bits/token (or lowest in ≥4/5 folds), not a complexity/fallback artefact, stable across Currier A/B. Outcomes: STRUCTURAL_SUPPORT / REPRODUCED_BUT_NOT_VALIDATED / REPRODUCTION_FAILURE / SPECIFICATION_AMBIGUITY.
-- **R3** (`TRANSFER`): DEFERRED (needs a genuinely independent transcription with provenance/hash).
-
-Honesty anchors: zero chain-rule residual is a mathematical identity, not evidence; P70 is **non-prospective** (built on the whole VMS), so the folio split is only a common comparison surface, never "validated holdout". No E007 target computed.
-
-**PREFLIGHT_AMENDMENT_001** (committed pre-reveal) fixed all open operationalizations: A8 = deterministic per-type sha256 cut with a development-only slot-length profile; **A4 = DEFERRED_PRE_REVEAL** (gate competitors = A0,A1,A2,A3,A5,A6,A7,A8); R1 tolerances (non-degenerate parse ≥85%, empty-core 52.7±10pp, total entropy 10.311±1.0; reconstruction/zero-residual descriptive only); model-cost = char-code of literal inventories + Elias-gamma ints; Gate-3 folds = 5-fold cross-fitted bits/token; Currier from ZL3b `$L` (A/B); major sections from ZL3b `$I` (tokens≥2000 & folios≥8 ⇒ {S,H,B,P}); running-text = paragraph `P*` loci (`loci.is_running_text`); P70 parse precedence in `p70.parse_p70`; KT coder in `mdl.KTCoder`. Helpers are fixture-tested; no corpus metric run. Next action: implement `run.py`/`validate.py` and perform the first reveal, writing `results.json` before `REPORT.md`.
+`E008_mechanism_competition` — **READY_TO_FREEZE_PLAN** (draft only). The next cycle audits the draft and freezes `PLAN.md` without computing results. Inputs: E007 benchmark machinery (`voynichlab.mdl`, `p70`), the 2026-12-13 scouting in `external/repos.yml` (voynich-scribe, voynich-testbench), and the unscheduled ideas in `ROADMAP.md`.
 
 ## Previously completed
 
+- `E007_p70_replication` — REPRODUCED_BUT_NOT_VALIDATED (P70 best overall, not in section P; H009 not supported as uniquely explanatory).
 - `E006_canonical_sequence_holdout` — INCONCLUSIVE_UNDERPOWERED (1 qualifying holdout chain < floor 3; H008 unresolved; no tuning of the revealed holdout).
 
 ## After E006
