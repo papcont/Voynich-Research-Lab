@@ -13,7 +13,7 @@
 | E009 | NOT_EXECUTABLE — upstream unavailable | Deshuffling Matrix blind test |
 | E010 | READY_TO_FREEZE_PLAN (after E008c) | External decode-claim stress tests |
 | E008b | DONE — BOTH_SPECIFIC (H015 supported) | Specificity control: scorecard on meaningful Latin (Pliny NH 20–27, ITTB) poured into the VMS layouts; G5 rejected on Latin via near-repeat density |
-| **E008c** | **PLAN_FROZEN** | C-family controls: frozen non-trivial encodings (verbose/syllabic/abbreviation) of the same Latin — do they raise one-edit-neighbour density to VMS levels and let G5 pass? |
+| **E008c** | **PLAN_FROZEN** | C-family controls: frozen non-trivial encodings (vowel-homophonic/verbose 2-glyph/contraction) of the same Latin — do they raise one-edit-neighbour density to VMS levels and let G5 pass? |
 | E011 | DONE — DISCRIMINATING | Calibrated self-citation (copy rates matched on development net of chance matches) + explicit line-end mechanism, fresh preregistration and split |
 
 ## Unscheduled ideas (not preregistered, no claims)
