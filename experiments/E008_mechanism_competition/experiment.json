@@ -68,5 +68,8 @@
     "NONE_REJECTED",
     "INCONCLUSIVE_UNDERPOWERED"
   ],
-  "claim_ceiling": "Implementation-level sufficiency/insufficiency for the scorecard at this power; not meaninglessness, not language, not decipherment."
+  "claim_ceiling": "Implementation-level sufficiency/insufficiency for the scorecard at this power; not meaninglessness, not language, not decipherment.",
+  "amendments": [
+    "PREFLIGHT_AMENDMENT_001.md"
+  ]
 }
