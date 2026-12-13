@@ -1,0 +1,73 @@
+{
+  "experiment_id": "E012",
+  "name": "line_preserving_natural_controls",
+  "status": "PLAN_FROZEN",
+  "frozen_utc": "2026-12-14",
+  "evidence_class": "FROZEN_CONTROL (no item value computed on either manuscript corpus before freeze)",
+  "question": "Do medieval manuscripts with real line breaks show VMS-scale line-end/line-start glyph shifts, and do they defeat a line-agnostic generator as the VMS does?",
+  "hypotheses": [
+    "H019",
+    "H020",
+    "H021",
+    "H022"
+  ],
+  "inputs": [
+    {
+      "source": "data/raw/htr/CREMMA-Medieval-LAT",
+      "upstream": "HTR-United/CREMMA-Medieval-LAT@292525969ad98380b398e6606a9c2a36d51913ae",
+      "manifest_sha256": "416e12f7865ff933c2a9808e9ff58d08b10920aea77e16b145ae700637875f67",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "data/raw/htr/cremma-medieval",
+      "upstream": "HTR-United/cremma-medieval@bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4",
+      "manifest_sha256": "48e6213b9daa3a5d6798c3ce1b35d0d87d7273ab076fca5a2213815d1fbab429",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "holdout": null,
+  "metrics": [
+    "I1_EDGE_MI",
+    "I3_LINE_START_JSD",
+    "I4_LINE_END_JSD",
+    "I5_LEN_MEAN",
+    "I6_EXACT_REPEAT",
+    "I7_NEAR_REPEAT"
+  ],
+  "nulls": [
+    "G0_bag",
+    "G1_2",
+    "G1_2E",
+    "G5_calibrated_selfcitation_closure"
+  ],
+  "alpha": {
+    "H019_H020": "0.05/4",
+    "scorecard": "0.05/6 per corpus"
+  },
+  "seeds": {
+    "generation": [
+      20261320,
+      20261321,
+      20261322,
+      20261323,
+      20261324
+    ],
+    "bootstrap": 20261325,
+    "calibration": [
+      20261230,
+      20261231,
+      20261232,
+      20261233,
+      20261234,
+      20261235,
+      20261236,
+      20261237
+    ]
+  },
+  "seed": 20261320,
+  "reused_code": {
+    "E008_run": "c1529a4",
+    "E011_run": "15c935f"
+  },
+  "claim_ceiling": "Whether natural manuscripts with real lines show VMS-scale line effects and defeat a line-agnostic generator; no claim about what the VMS is."
+}

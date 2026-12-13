@@ -38,13 +38,11 @@ Retained structural observations:
 
 ## Active frontier
 
-**BLOCKED: human choice needed.** All preregistered roadmap items are done or not executable. Options, from `RESEARCH_STATE.json` `blocked_reason`:
+`E012_line_preserving_natural_controls` — **PLAN_FROZEN** (2026-12-14).
 
-- (a) E008f, a generator robustness family;
-- (b) a voynich-scribe meaningless-copy null vs the edge effects;
-- (c) a test of the line-position generator conflict;
-- (d) line-preserving natural-language controls;
-- (e) Lean-certified cipher-class exclusions.
+- Data: CREMMA Latin and Old French manuscript ground truth with real line breaks. Fetch with `python scripts/fetch_htr_controls.py` (gitignored `data/raw/htr/`).
+- Tests: H019 (line-end I4 at VMS scale), H020 (line-start I3), H021 (G1_2 fails I4), H022 (G5 still rejected).
+- Next: implement, commit before the reveal, run.
 
 ## Previously completed
 

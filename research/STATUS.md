@@ -147,8 +147,12 @@ E010 is **NOT_EXECUTABLE** (2026-12-14).
   licence.
 - The stress protocol S1–S4 is frozen for any future claim.
 
-**State: BLOCKED pending a human choice of the next frontier.** The options
-are listed in `RESEARCH_STATE.json`. E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
+The human chose option (d). Active: **E012** (PLAN_FROZEN 2026-12-14), a
+line-preserving natural-language control. It uses medieval Latin and Old
+French manuscript ground truth with real line breaks (HTR-United CREMMA, CC BY
+4.0) to test whether VMS-scale line-end and line-start shifts and the
+failure of a line-agnostic generator also occur in natural manuscripts
+(H019–H022). E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
 plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
 
 - An abjad of ITTB Latin reaches **VMS-level near-repeat density** (22–24 %),
@@ -184,5 +188,9 @@ E010 is **NOT_EXECUTABLE** (2026-12-14).
   licence.
 - The stress protocol S1–S4 is frozen for any future claim.
 
-**State: BLOCKED pending a human choice of the next frontier.** The options
-are listed in `RESEARCH_STATE.json`.
+The human chose option (d). Active: **E012** (PLAN_FROZEN 2026-12-14), a
+line-preserving natural-language control. It uses medieval Latin and Old
+French manuscript ground truth with real line breaks (HTR-United CREMMA, CC BY
+4.0) to test whether VMS-scale line-end and line-start shifts and the
+failure of a line-agnostic generator also occur in natural manuscripts
+(H019–H022).
