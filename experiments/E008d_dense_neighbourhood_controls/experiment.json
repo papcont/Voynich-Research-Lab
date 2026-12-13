@@ -1,7 +1,7 @@
 {
   "experiment_id": "E008d",
   "name": "dense_neighbourhood_controls",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_CONTROL (no E008d item value computed before freeze; mechanisms selected knowing E008c I7 levels, declared)",
   "question": "Can a meaning-preserving dense-neighbourhood mechanism (contraction+homophony, abjad, natural Vietnamese) let G5 pass the local scorecard?",
@@ -83,5 +83,10 @@
     "E011_run": "15c935f",
     "E008b_run": "d06c80e"
   },
-  "claim_ceiling": "Mechanism X on these texts does / does not let G5 pass the local scorecard at near-repeat density Y; not evidence the VMS uses it; no decipherment."
+  "claim_ceiling": "Mechanism X on these texts does / does not let G5 pass the local scorecard at near-repeat density Y; not evidence the VMS uses it; no decipherment.",
+  "result": "ALL_SPECIFIC",
+  "H017": "FALSIFIED",
+  "plan_commit": "6fd83a4",
+  "pre_reveal_code_commit": "a766e83",
+  "amendments": []
 }

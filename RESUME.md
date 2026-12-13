@@ -30,17 +30,18 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E008c_c_family_encoding_control` — **COMPLETED, ALL_SPECIFIC** (2026-12-13; plan `d300c17`, code `1b75b38`, validator PASS). Three frozen encodings of the E008b Latin streams were tested: C1 vowel-homophonic, C2 verbose 2-glyph and C3 contraction.
+`E008d_dense_neighbourhood_controls` — **COMPLETED, ALL_SPECIFIC** (2026-12-13; plan `6fd83a4`, code `a766e83`, validator PASS). Mechanisms: D1 contraction + homophony, D2 abjad (Latin), D3 natural Vietnamese (UD VTB, two disjoint samples).
 
-- G5 is rejected in all 6 cells, so H016 is FALSIFIED. The prediction was wrong.
-- Near-repeat density reaches at most 0.107. The VMS has 0.20–0.25.
+- H017 is FALSIFIED, as predicted.
+- ITTB abjad reaches VMS-level near-repeat density (0.225 / 0.235). G5 is rejected there only thinly (A I1 plus the I4 artefact).
 
 ## Active frontier
 
-`E008d_dense_neighbourhood_controls` — **PLAN_FROZEN** (2026-12-13). D1 contraction + homophony and D2 abjad on the E008b Latin streams; D3 natural Vietnamese (UD VTB, CC BY-SA 4.0; fetch with `scripts/fetch_latin_controls.py`), two disjoint samples; H017. Next: implement run.py/validate.py, commit pre-reveal, run. After that: `E010_external_claim_stress_tests` (READY_TO_FREEZE_PLAN, stub).
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Recommended alternative: **E008e**, G5 artefact repair, retested on the VMS and all 20 control cells.
 
 ## Previously completed
 
+- `E008d_dense_neighbourhood_controls` — ALL_SPECIFIC (abjad reaches VMS-level density; rejection thin; H017 falsified).
 - `E008c_c_family_encoding_control` — ALL_SPECIFIC (3 encodings of Latin still rejected; near-repeat density far below VMS; H016 falsified).
 - `E008b_latin_specificity_control` — BOTH_SPECIFIC (scorecard rejects G5 on meaningful Latin via near-repeat density; H015 supported).
 - `E011_calibrated_selfcitation_line_end` — DISCRIMINATING (G5 passes all 13 pairs; closure-only fails line-end in B).

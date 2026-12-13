@@ -137,6 +137,15 @@ homophony, verbose two-glyph coding and contraction with a mark.
   were tested.
 
 Next frontier: **E010** — stress tests of external full-decode claims
-(READY_TO_FREEZE_PLAN). Active: **E008d** (PLAN_FROZEN), dense-neighbourhood controls (D1
-contraction + homophony, D2 abjad, D3 natural Vietnamese): can any of them let G5
-pass (H017)?
+(READY_TO_FREEZE_PLAN). E008d is **complete: all six cells SPECIFIC, H017 FALSIFIED** (2026-12-13;
+plan `6fd83a4`, code `a766e83`, validator PASS; the prediction was correct).
+
+- An abjad of ITTB Latin reaches **VMS-level near-repeat density** (22–24 %),
+  so density alone is not unique to the VMS. G5 is still rejected there, but
+  thinly: one I1 pair, the known I4 closure–copy artefact and a modest I7
+  overshoot.
+- Natural Vietnamese (one glyph per diacritic) has low density (4–6 %).
+- The most common G5 failure on meaningful text is I1, an overshoot of edge
+  MI. This may be partly a TRAIN-noise artefact.
+- Recommended next step is E008e: repair the G5 artefacts and retest
+  specificity on the VMS and all 20 control cells.

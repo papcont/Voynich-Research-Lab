@@ -11,10 +11,11 @@
 | E007 | DONE — REPRODUCED_BUT_NOT_VALIDATED | Independent P70 grammar replication |
 | E008 | DONE — ALL_REJECTED | Mechanism tournament (G family + Markov; N/C deferred to E008b) |
 | E009 | NOT_EXECUTABLE — upstream unavailable | Deshuffling Matrix blind test |
-| E010 | READY_TO_FREEZE_PLAN (after E008d) | External decode-claim stress tests |
+| **E010** | **READY_TO_FREEZE_PLAN** | External decode-claim stress tests |
 | E008b | DONE — BOTH_SPECIFIC (H015 supported) | Specificity control: scorecard on meaningful Latin (Pliny NH 20–27, ITTB) poured into the VMS layouts; G5 rejected on Latin via near-repeat density |
 | E008c | DONE — ALL_SPECIFIC (H016 falsified) | C-family controls: vowel-homophonic / verbose 2-glyph / contraction encodings of the same Latin; near-repeat density rises at most to 0.107 vs VMS 0.20–0.25; G5 still rejected |
-| **E008d** | **PLAN_FROZEN** | Dense-neighbourhood controls: D1 contraction + homophony, D2 abjad (Latin), D3 natural Vietnamese (UD VTB, two disjoint samples) — can any let G5 pass? |
+| E008d | DONE — ALL_SPECIFIC (H017 falsified) | Dense-neighbourhood controls: abjad of ITTB reaches VMS-level near-repeat density but G5 still (thinly) rejected; Vietnamese density low; I1 overshoot is the most common G5 failure |
+| E008e | QUEUED | G5 artefact repair (closure on new words only; shrunk boundary tables), preregistered on VMS + all 20 meaningful-text control cells: does specificity survive? |
 | E011 | DONE — DISCRIMINATING | Calibrated self-citation (copy rates matched on development net of chance matches) + explicit line-end mechanism, fresh preregistration and split |
 
 ## Unscheduled ideas (not preregistered, no claims)
