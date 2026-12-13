@@ -10,3 +10,25 @@ sources:
     upstream_git_blob_sha1: 2a4533ab9bdfa85db9bad602d590978953055df1
     local_path: data/raw/ZL3b-n.txt
     redistribution: do_not_commit_by_default
+  pliny_nh:
+    role: E008b_natural_language_control
+    work: Pliny the Elder, Naturalis Historia (ed. K. F. T. Mayhoff, Teubner 1906), Perseus electronic edition
+    upstream_repository: PerseusDL/canonical-latinLit
+    upstream_commit: ec4cd4eacc2fb15239e769bb45e8cc4770ee2412
+    upstream_path: data/phi0978/phi001/phi0978.phi001.perseus-lat2.xml
+    upstream_git_blob_sha1: 01c917eafaec4a75da3704c86c97274dee82bdbc
+    sha256: 113b3df1fa7efe9fbb337fac01aec07cee474ca533386c1b6f3332fd34251c37
+    license: CC BY-SA 4.0 (repository license.md; README "unless otherwise indicated")
+    local_path: data/raw/phi0978.phi001.perseus-lat2.xml
+    redistribution: do_not_commit (derived statistics only)
+  ud_latin_ittb:
+    role: E008b_natural_language_control
+    work: Index Thomisticus Treebank (Thomas Aquinas and related authors, medieval Latin), UD release
+    upstream_repository: UniversalDependencies/UD_Latin-ITTB
+    upstream_commit: 16cc97fce6969cdec628544c57194938281fbcdf
+    upstream_path: la_ittb-ud-train.conllu
+    upstream_git_blob_sha1: 710eb569fcc14184ad8340dfb0a92759b666275d
+    sha256: 7a8ed5d4a3391e918213ffa988f0930364e009e97a4ae4c3c820837fb3cfe29a
+    license: CC BY-NC-SA 3.0 (LICENSE.txt); non-commercial research use only
+    local_path: data/raw/la_ittb-ud-train.conllu
+    redistribution: do_not_commit (derived statistics only)
