@@ -93,9 +93,23 @@ repository is no longer publicly reachable (checked 2026-12-13) and no copy was
 vendored. H010 stays untested; reconstructing the rules from memory would
 break provenance.
 
-Next frontier: **E011** — calibrated self-citation + explicit line-end closure
-(**PLAN_FROZEN**). It uses a role-swapped split, with E008's holdout as
-training data and E008's development folios for evaluation. H013 and H014. The 2026-12-13
-scouting adds concrete G-family competitors (`voynich-scribe` copy-and-mutate
-generator) and a methodological constraint (`voynich-testbench`: null order
-decides solver detection). See `external/repos.yml`.
+E011 is **complete: DISCRIMINATING** (2026-12-13, role-swapped split, code
+`15c935f` before the reveal, validator PASS).
+
+- A **calibrated local generator (G5)** is NOT_REJECTED on all 13 E008
+  scorecard pairs (H013 not falsified; the prediction was REJECTED). G5 has
+  order-2 glyph context, position-specific word models, a boundary rule, a
+  line-end closure and about 5 % copying.
+- **Most observed local repetition is chance.** Calibrated deliberate copy
+  rates are small.
+- A last-glyph closure alone reproduces the line-end shift in Currier A but
+  not in B (H014 falsified). Line-final B tokens differ beyond their last
+  glyph (exploratory).
+- None of this is evidence of meaninglessness: the tables are learned from
+  the text, power is limited, and N/C planted controls are untested.
+
+Next frontier: **E010** — stress tests of external full-decode claims
+(READY_TO_FREEZE_PLAN; not drafted). **E008b**, the N/C planted controls on
+the E008 scorecard and the decisive complement to E011, needs a natural-
+language corpus with verified license and provenance. Choosing that corpus is
+a human decision.

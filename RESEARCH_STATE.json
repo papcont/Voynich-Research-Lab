@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T22:00:00Z",
-  "status": "PLAN_FROZEN",
-  "active_experiment": "E011_calibrated_selfcitation_line_end",
-  "next_action": "Implement frozen E011 PLAN.md: run.py importing E008 run.py (commit c1529a4) for items/G1_2/G3S, adding the line-end closure (G1_2E) and calibrated self-citation G5 (8-iteration calibration on TRAIN only), role-swapped arms (TRAIN = E008 folds {3,4}, EVAL = {0,1,2}), 13 fixed pairs, alpha 0.05/13; independent validate.py. Commit code before running; results.json before REPORT.md.",
+  "updated_utc": "2026-12-13T22:40:00Z",
+  "status": "READY_TO_FREEZE_PLAN",
+  "active_experiment": "E010_external_claim_stress_tests",
+  "next_action": "Draft and freeze E010 PLAN.md: pick pinned external full-decode claims from external/repos.yml (semantic_claim category), check licence and availability at pin, and define claim-agnostic stress tests fixed before any run: blind controls (G5/E011 output, shuffled text, other folios through the same mapping), output degrees of freedom, and predictions on unseen folios. Treat glosses as competitors, never gold. If no claim has an executable, pinned mapping, record NOT_EXECUTABLE rather than reconstructing it.",
   "blocked_reason": null,
-  "last_completed_experiment": "E009_deshuffling_blind_test",
-  "last_completed_result": "NOT_EXECUTABLE_UPSTREAM_UNAVAILABLE",
+  "last_completed_experiment": "E011_calibrated_selfcitation_line_end",
+  "last_completed_result": "DISCRIMINATING",
   "scientific_claim_ceiling": "Structural evidence only; no plaintext, language or semantic decipherment claim.",
   "auto_advance": true
 }

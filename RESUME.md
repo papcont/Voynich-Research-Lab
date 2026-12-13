@@ -30,21 +30,20 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E008_mechanism_competition` — **COMPLETED, ALL_REJECTED** (2026-12-13; plan `b061499`, code `c1529a4`, Stage 1 `1c1e025` committed before the holdout; validator PASS). Eight generators, seven items, per Currier language, development → holdout folio split.
+`E011_calibrated_selfcitation_line_end` — **COMPLETED, DISCRIMINATING** (2026-12-13; plan `cecc06e`, code `15c935f`, validator PASS). Role-swapped split: E008's holdout is TRAIN and its development folios are EVAL. The E008 scorecard is reused unchanged.
 
-- No entrant reproduces the scorecard.
-- The line-final character shift (I4) is unexplained by every entrant.
-- The `y → qo` edge effect is reproduced by order-2 character context.
-- H011 (G3S self-citation) is FALSIFIED at the implementation level, because its copy rates were miscalibrated (double-counted chance matches).
-- H012 (Markov ≤ 3 insufficient) is NOT_FALSIFIED.
-- N/C families are deferred to E008b.
+- G5 (calibrated self-citation + place/boundary rules + line-end closure) is NOT_REJECTED on 13/13 pairs, so H013 is not falsified.
+- G1_2E (order-2 chain + closure) fails I4 in B, so H014 is falsified.
+- Calibrated copy rates are small, which means most local repetition is chance.
+- This is not evidence of meaninglessness.
 
 ## Active frontier
 
-`E011_calibrated_selfcitation_line_end` — **PLAN_FROZEN**. Role-swapped split: E008's holdout folios are TRAIN, and E008's development folios are EVAL. The E008 scorecard is reused unchanged (13 pairs, α = 0.05/13, imported code at `c1529a4`). Entrants: G1_2 and G3S as references, plus G1_2E (order-2 chain + line-end closure) and G5 (calibrated self-citation + closure). Hypotheses H013 and H014. E009 is NOT_EXECUTABLE because its upstream is unavailable.
+`E010_external_claim_stress_tests` — **READY_TO_FREEZE_PLAN** (stub). Pending human decision: **E008b**, N/C planted controls, needs a natural-language corpus with verified license.
 
 ## Previously completed
 
+- `E011_calibrated_selfcitation_line_end` — DISCRIMINATING (G5 passes all 13 pairs; closure-only fails line-end in B).
 - `E009_deshuffling_blind_test` — NOT_EXECUTABLE (pinned upstream no longer reachable; H010 untested).
 - `E008_mechanism_competition` — ALL_REJECTED (line-end effect unexplained by all eight generators; edge effect reproduced by order-2 char context).
 - `E007_p70_replication` — REPRODUCED_BUT_NOT_VALIDATED (P70 best overall, not in section P; H009 not supported as uniquely explanatory).

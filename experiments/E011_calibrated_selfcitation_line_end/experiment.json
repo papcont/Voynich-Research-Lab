@@ -1,7 +1,7 @@
 {
   "experiment_id": "E011",
   "name": "calibrated_selfcitation_line_end",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_HOLDOUT (role-swapped: E008 holdout -> TRAIN, E008 development -> EVAL)",
   "hypotheses": [
@@ -48,5 +48,9 @@
   "claim_ceiling": "Mechanism-level: a local line-end closure can/cannot generate the line-final shift; calibrated self-citation does/does not reproduce the scorecard. No semantics.",
   "amendments": [
     "PREFLIGHT_AMENDMENT_001.md"
-  ]
+  ],
+  "result": "DISCRIMINATING",
+  "H013": "NOT_FALSIFIED",
+  "H014": "FALSIFIED",
+  "pre_reveal_code_commit": "15c935f"
 }
