@@ -72,10 +72,25 @@ specific to P70 is 0.92 bits/token over A8. This is NON-PROSPECTIVE (P70 was
 built on the whole VMS). The section-P exception is exploratory and may not
 redefine the gate.
 
-Next frontier: **E008** — generator falsification scorecard (**PLAN_FROZEN**
-2026-12-13; H011 skribe-class sufficiency, H012 Markov insufficiency; two-stage
-design: development-only informativeness stage, then holdout; N/C deferred to
-E008b; no metric computed). The 2026-12-13
+E008 is **complete: ALL_REJECTED** (2026-12-13; Stage 1 committed `1c1e025`
+before the holdout; validator PASS). None of the eight implemented mechanisms
+reproduces the held-out scorecard: bag of tokens, character Markov k=1–3,
+token bigram, self-citation with or without place rules, and the P70 slot
+generator.
+
+- The **line-final character shift (I4) is reproduced by no entrant**. The
+  best, G3S with a line-final new-word model, recovers about half.
+- The **`y → qo` edge effect and edge MI are reproduced by order-2 character
+  context** across the word separator, and by a token bigram. The edge state
+  is shallow and local at this power.
+- Self-citation in this minimal implementation overshoots repetition, because
+  its frozen copy rates double-count chance matches. H011 is therefore
+  falsified only at the implementation level.
+- H012 (Markov ≤ 3 insufficient) held.
+
+Next frontier: **E009** — Deshuffling Matrix blind test (queued; plan not yet
+drafted). Candidate follow-up **E011** (calibrated self-citation + explicit
+line-end mechanism, freshly preregistered) is listed in `ROADMAP.md`. The 2026-12-13
 scouting adds concrete G-family competitors (`voynich-scribe` copy-and-mutate
 generator) and a methodological constraint (`voynich-testbench`: null order
 decides solver detection). See `external/repos.yml`.

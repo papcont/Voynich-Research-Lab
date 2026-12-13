@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T20:40:00Z",
-  "status": "PLAN_FROZEN",
-  "active_experiment": "E008_mechanism_competition",
-  "next_action": "Implement frozen E008 PLAN.md: run.py with --stage 1 (train D1 -> evaluate D2, per Currier language; write stage1.json with informative (item,lang) list) and --stage 2 (refuses unless stage1.json is committed; train on development -> evaluate holdout), plus independent validate.py. Commit run.py/validate.py and any pre-reveal amendment BEFORE running stage 1; commit stage1.json BEFORE stage 2. Write results.json before REPORT.md. Do not change entrants, items, seeds, alpha or decision rule.",
+  "updated_utc": "2026-12-13T21:30:00Z",
+  "status": "READY_TO_FREEZE_PLAN",
+  "active_experiment": "E009_deshuffling_blind_test",
+  "next_action": "Draft and freeze E009 PLAN.md (H010 Deshuffling Matrix): pin and license-check the upstream spec (external/repos.yml, CC-BY-4.0 stated), decide whether the published rules are deterministic enough to reimplement blind (else record SPECIFICATION_AMBIGUITY or BLOCKED), define blind controls (shuffled/Markov/generator inputs through the same pipeline), a Latin-ness metric fixed before any run, a fresh folio split, and the claim ceiling (readable Latin is not validation). Compute nothing before the freeze.",
   "blocked_reason": null,
-  "last_completed_experiment": "E007_p70_replication",
-  "last_completed_result": "REPRODUCED_BUT_NOT_VALIDATED",
+  "last_completed_experiment": "E008_mechanism_competition",
+  "last_completed_result": "ALL_REJECTED",
   "scientific_claim_ceiling": "Structural evidence only; no plaintext, language or semantic decipherment claim.",
   "auto_advance": true
 }

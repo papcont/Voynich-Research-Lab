@@ -1,7 +1,7 @@
 {
   "experiment_id": "E008",
   "name": "mechanism_competition",
-  "status": "PLAN_FROZEN",
+  "status": "COMPLETED",
   "frozen_utc": "2026-12-13",
   "evidence_class": "FROZEN_HOLDOUT (folio split; corpus previously explored)",
   "question": "Do specific generation mechanisms trained on development folios reproduce a frozen structural scorecard on held-out folios within the real-text ceiling?",
@@ -71,5 +71,10 @@
   "claim_ceiling": "Implementation-level sufficiency/insufficiency for the scorecard at this power; not meaninglessness, not language, not decipherment.",
   "amendments": [
     "PREFLIGHT_AMENDMENT_001.md"
-  ]
+  ],
+  "result": "ALL_REJECTED",
+  "H011": "FALSIFIED (implementation-level)",
+  "H012": "NOT_FALSIFIED",
+  "stage1_commit": "1c1e025",
+  "pre_stage1_code_commit": "c1529a4"
 }

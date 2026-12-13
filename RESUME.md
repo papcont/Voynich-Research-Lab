@@ -30,20 +30,22 @@ Retained structural observations:
 
 ## Last completed experiment
 
-`E007_p70_replication` — **COMPLETED, REPRODUCED_BUT_NOT_VALIDATED** (first reveal 2026-12-13T19:55:36Z, pre-reveal code `6e26c74`, Amendments 001+002, independent validator PASS).
+`E008_mechanism_competition` — **COMPLETED, ALL_REJECTED** (2026-12-13; plan `b061499`, code `c1529a4`, Stage 1 `1c1e025` committed before the holdout; validator PASS). Eight generators, seven items, per Currier language, development → holdout folio split.
 
-- R1 REPRODUCED on ZL3b: non-degenerate 99.6 %, empty core 55.3 % (published 52.7), total chain entropy 10.113 (published 10.311). The zero residual is an identity.
-- R2: P70 has the lowest prequential KT description length overall (15.033 bits/token; A0 16.906). It beats A1, A2, A3, A5, A6, A7, A8 by ≥0.18 bits/token in 5/5 folds and is lowest in Currier A, B and sections S, H, B.
-- **Gate 5 fails in section P** (A6 no-suffix lower by 0.073), so H009 "uniquely explanatory" is not supported.
-- A random matched 4-cut (A8) already gains 0.95 bits/token over the whole token; the P70-specific gain is 0.92 over A8.
-- The result is NON-PROSPECTIVE. The section-P exception is exploratory.
+- No entrant reproduces the scorecard.
+- The line-final character shift (I4) is unexplained by every entrant.
+- The `y → qo` edge effect is reproduced by order-2 character context.
+- H011 (G3S self-citation) is FALSIFIED at the implementation level, because its copy rates were miscalibrated (double-counted chance matches).
+- H012 (Markov ≤ 3 insufficient) is NOT_FALSIFIED.
+- N/C families are deferred to E008b.
 
 ## Active frontier
 
-`E008_mechanism_competition` — **PLAN_FROZEN** (see `experiments/E008_mechanism_competition/PLAN.md`). Eight entrants (G0 bag, G1_1–3 char Markov, G2 token bigram, G3 self-citation, G3S self-citation + place rules, G4 P70 slots), seven items (edge MI, y→qo, line-start/-end JSD, length, exact/near repeat), per Currier language. Stage 1 (D1→D2, development only) selects informative items and is committed before Stage 2 (development→holdout). Hypotheses H011 (G3S sufficient) and H012 (Markov ≤3 insufficient). N/C deferred to E008b. No metric computed. Inputs: E007 benchmark machinery (`voynichlab.mdl`, `p70`), the 2026-12-13 scouting in `external/repos.yml` (voynich-scribe, voynich-testbench), and the unscheduled ideas in `ROADMAP.md`.
+`E009_deshuffling_blind_test` — **READY_TO_FREEZE_PLAN** (stub draft). The next cycle drafts and freezes an independent blind implementation test of the Deshuffling Matrix (H010) from its published specification, pinned in `external/repos.yml`. Readable Latin output is not validation, and blind controls are required. High-value alternative: E011 (see ROADMAP).
 
 ## Previously completed
 
+- `E008_mechanism_competition` — ALL_REJECTED (line-end effect unexplained by all eight generators; edge effect reproduced by order-2 char context).
 - `E007_p70_replication` — REPRODUCED_BUT_NOT_VALIDATED (P70 best overall, not in section P; H009 not supported as uniquely explanatory).
 - `E006_canonical_sequence_holdout` — INCONCLUSIVE_UNDERPOWERED (1 qualifying holdout chain < floor 3; H008 unresolved; no tuning of the revealed holdout).
 
